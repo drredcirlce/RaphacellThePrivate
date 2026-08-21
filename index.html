@@ -1,0 +1,1805 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RPC 재생의학 VIP 센터 | 일본 후생노동성 인가 96.8% 생세포 줄기세포·NK세포 클리닉</title>
+  <meta name="description" content="단 4시간 무동결 96.8% 생세포의 기적. 일본 후생노동성 제2종 공식 인가 텐진 홀리스틱 뷰티 클리닉 연계, 김응석 대한줄기세포치료학회장 1:1 사전 정밀 스크리닝 시스템." />
+
+  <!-- Google Fonts: Cormorant Garamond, Montserrat & Noto Sans KR -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Montserrat:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Multilingual i18n Engine (KO / JA / EN) -->
+  <script src="./i18n.js"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#071224',          // Deep Navy Dark Canvas
+              darker: '#040B17',        // Ultra Deep Shadow Navy
+              surface: '#0D2040',       // Rich Navy Surface
+              card: '#132B54',          // Royal Navy Card
+              cardHover: '#1B386B',     // Elevated Hover Navy
+              gold: '#C5A880',          // Imperial Gold
+              goldLight: '#EBD9C0',     // Light Imperial Gold
+              goldDark: '#9E825B',      // Antique Gold
+              goldAccent: '#DFB76C',    // Vibrant Accent Gold
+              platinum: '#F7F9FA',      // Slate White
+              muted: '#94A3B8',         // Refined Muted Gray-Blue
+              border: '#1E3A66',        // Deep Slate Border
+              borderGold: 'rgba(197, 168, 128, 0.35)',
+              accent: '#38BDF8',
+            }
+          },
+          fontFamily: {
+            sans: ['"Noto Sans KR"', '"Montserrat"', 'sans-serif'],
+            serif: ['"Cormorant Garamond"', 'serif'],
+            mono: ['"SF Mono"', 'Menlo', 'monospace']
+          },
+          backgroundImage: {
+            'gold-gradient': 'linear-gradient(135deg, #FDF7EE 0%, #EBD9C0 25%, #C5A880 60%, #9E825B 100%)',
+            'gold-text': 'linear-gradient(90deg, #FFFFFF 0%, #F5E6CC 40%, #C5A880 80%)',
+            'navy-gradient': 'linear-gradient(180deg, #071224 0%, #0D2040 100%)',
+            'radial-glow': 'radial-gradient(circle at 50% 0%, rgba(197, 168, 128, 0.18) 0%, rgba(7, 18, 36, 0) 70%)',
+            'hero-mesh': 'radial-gradient(at 10% 15%, rgba(197, 168, 128, 0.12) 0px, transparent 45%), radial-gradient(at 90% 85%, rgba(13, 32, 64, 0.9) 0px, transparent 50%)'
+          },
+          boxShadow: {
+            'gold-sm': '0 0 15px rgba(197, 168, 128, 0.2)',
+            'gold-lg': '0 0 35px rgba(197, 168, 128, 0.35)',
+            'card-elevated': '0 20px 40px -10px rgba(4, 11, 23, 0.8), 0 0 0 1px rgba(197, 168, 128, 0.25)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background-color: #071224;
+      color: #F7F9FA;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    .text-gold-gradient {
+      background: linear-gradient(135deg, #FFFFFF 0%, #FDF7EE 25%, #C5A880 75%, #9E825B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .gold-border-glow {
+      border: 1px solid rgba(197, 168, 128, 0.28);
+      transition: all 0.35s ease;
+    }
+    .gold-border-glow:hover {
+      border-color: rgba(197, 168, 128, 0.7);
+      box-shadow: 0 10px 30px rgba(197, 168, 128, 0.22);
+    }
+    .badge-gold {
+      background: linear-gradient(135deg, rgba(197, 168, 128, 0.15) 0%, rgba(158, 130, 91, 0.08) 100%);
+      border: 1px solid rgba(197, 168, 128, 0.45);
+      color: #EBD9C0;
+    }
+    .badge-navy {
+      background: rgba(13, 32, 64, 0.85);
+      border: 1px solid rgba(197, 168, 128, 0.3);
+      color: #F7F9FA;
+    }
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #071224;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1E3A66;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #C5A880;
+    }
+    /* Glass Effect */
+    .glass-header {
+      background: rgba(7, 18, 36, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(197, 168, 128, 0.2);
+    }
+    .pulse-gold {
+      animation: pulseGlow 2.8s infinite;
+    }
+    @keyframes pulseGlow {
+      0%, 100% {
+        box-shadow: 0 0 15px rgba(197, 168, 128, 0.2);
+      }
+      50% {
+        box-shadow: 0 0 35px rgba(197, 168, 128, 0.55);
+      }
+    }
+  </style>
+</head>
+<body class="bg-brand-dark text-slate-100 antialiased selection:bg-brand-gold selection:text-brand-dark">
+
+  <!-- ================= TOP NAVIGATION BAR ================= -->
+  <header class="fixed top-0 left-0 right-0 z-40 glass-header transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-3 sm:px-5 lg:px-8 h-20 flex items-center justify-between gap-2 sm:gap-4">
+      
+      <!-- Brand Logo (Compact & Crisp) -->
+      <a href="#" onclick="window.scrollTo({top:0, behavior:'smooth'}); return false;" class="flex items-center gap-2.5 group shrink-0" id="nav-brand-logo">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-brand-goldLight via-brand-gold to-brand-goldDark flex items-center justify-center shadow-gold-sm group-hover:shadow-gold-lg transition-all shrink-0">
+          <i data-lucide="dna" class="w-5 h-5 sm:w-6 sm:h-6 text-brand-dark"></i>
+        </div>
+        <div class="flex flex-col">
+          <div class="flex items-center gap-1.5">
+            <span class="font-serif text-lg sm:text-xl md:text-2xl font-bold tracking-tight text-white">RaphaCell</span>
+            <span class="text-[9px] sm:text-[10px] px-1.5 py-0.5 rounded bg-brand-gold/15 text-brand-goldLight border border-brand-gold/30 font-semibold uppercase tracking-wider">The Private</span>
+          </div>
+          <span class="text-[8px] sm:text-[9px] text-brand-muted tracking-wider uppercase font-medium hidden sm:inline">Precision Medicine</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu (Visible from md / 768px+) -->
+      <nav class="hidden md:flex items-center gap-3 lg:gap-5 xl:gap-6 text-xs lg:text-sm font-medium text-slate-300">
+        <button onclick="smoothScrollTo('#authority')" class="hover:text-brand-goldLight transition-colors py-1.5 whitespace-nowrap" id="nav-item-authority">
+          <span data-i18n="nav.authority">의료진/권위</span>
+        </button>
+        <button onclick="smoothScrollTo('#technology')" class="hover:text-brand-goldLight transition-colors py-1.5 whitespace-nowrap" id="nav-item-technology">
+          <span data-i18n="nav.technology">96.8% 생세포 기술</span>
+        </button>
+        <button onclick="smoothScrollTo('#programs')" class="hover:text-brand-goldLight transition-colors py-1.5 whitespace-nowrap" id="nav-item-programs">
+          <span data-i18n="nav.programs">치료 프로그램</span>
+        </button>
+        <button onclick="smoothScrollTo('#global-loop')" class="hover:text-brand-goldLight transition-colors py-1.5 whitespace-nowrap" id="nav-item-global-loop">
+          <span data-i18n="nav.globalLoop">글로벌 루프</span>
+        </button>
+        <button onclick="smoothScrollTo('#clinical-cases')" class="hover:text-brand-goldLight transition-colors py-1.5 whitespace-nowrap" id="nav-item-clinical-cases">
+          <span data-i18n="nav.clinicalCases">임상 증례</span>
+        </button>
+        <button onclick="smoothScrollTo('#vip-reservation')" class="hover:text-brand-goldLight transition-colors py-1.5 whitespace-nowrap text-brand-gold font-semibold" id="nav-item-vip-reservation">
+          <span data-i18n="nav.vipReservation">VIP 상담</span>
+        </button>
+      </nav>
+
+      <!-- Desktop Action & Language Switcher (Visible from md / 768px+) -->
+      <div class="hidden md:flex items-center gap-2 lg:gap-3 shrink-0">
+        <!-- 3-Language Switcher (KO / JA / EN) -->
+        <div class="flex items-center bg-brand-surface/90 border border-brand-borderGold rounded-xl p-0.5 lg:p-1 shadow-inner gap-0.5 text-xs font-semibold" id="desktop-lang-switcher">
+          <button onclick="setLanguage('ko')" id="lang-btn-ko" class="px-2 lg:px-2.5 py-1 rounded-lg transition-all bg-brand-gold text-brand-dark font-bold hover:opacity-90">
+            KO
+          </button>
+          <button onclick="setLanguage('ja')" id="lang-btn-ja" class="px-2 lg:px-2.5 py-1 rounded-lg transition-all text-slate-300 hover:text-white">
+            JA
+          </button>
+          <button onclick="setLanguage('en')" id="lang-btn-en" class="px-2 lg:px-2.5 py-1 rounded-lg transition-all text-slate-300 hover:text-white">
+            EN
+          </button>
+        </div>
+
+        <button onclick="smoothScrollTo('#vip-reservation')" class="px-3 sm:px-4 lg:px-5 py-2 sm:py-2.5 rounded-xl bg-gradient-to-r from-brand-goldDark via-brand-gold to-brand-goldLight text-brand-dark font-extrabold text-[11px] lg:text-xs tracking-wider uppercase hover:opacity-95 shadow-gold-sm transition-all transform hover:-translate-y-0.5 active:translate-y-0 shrink-0 whitespace-nowrap" id="header-cta-btn">
+          <span data-i18n="nav.ctaBtn">1:1 프라이빗 상담</span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu Toggle & Mobile Lang Switcher (<md) -->
+      <div class="flex items-center gap-2 md:hidden shrink-0">
+        <div class="flex items-center bg-brand-surface/90 border border-brand-borderGold rounded-lg p-0.5 text-xs font-bold" id="mobile-lang-switcher">
+          <button onclick="setLanguage('ko')" id="mobile-lang-btn-ko" class="px-2 py-1 rounded bg-brand-gold text-brand-dark transition-all">KO</button>
+          <button onclick="setLanguage('ja')" id="mobile-lang-btn-ja" class="px-2 py-1 rounded text-slate-300 hover:text-white transition-all">JA</button>
+          <button onclick="setLanguage('en')" id="mobile-lang-btn-en" class="px-2 py-1 rounded text-slate-300 hover:text-white transition-all">EN</button>
+        </div>
+        <button onclick="toggleMobileMenu()" class="p-2 rounded-xl text-slate-300 hover:text-white hover:bg-brand-surface border border-brand-borderGold/60 transition-colors" id="mobile-menu-toggle-btn" aria-label="메뉴 열기">
+          <i data-lucide="menu" id="menu-icon-open" class="w-5 h-5"></i>
+          <i data-lucide="x" id="menu-icon-close" class="w-5 h-5 hidden"></i>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-brand-dark/98 border-b border-brand-border px-6 py-6 space-y-4">
+      <div class="flex flex-col space-y-3 text-base">
+        <button onclick="mobileNavClick('#authority')" class="text-left py-2.5 text-slate-200 hover:text-brand-gold flex items-center justify-between border-b border-brand-border/40">
+          <span data-i18n="nav.mobileAuthority">의료진 및 학술적 권위 (김응석 학회장)</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-brand-muted"></i>
+        </button>
+        <button onclick="mobileNavClick('#technology')" class="text-left py-2.5 text-slate-200 hover:text-brand-gold flex items-center justify-between border-b border-brand-border/40">
+          <span data-i18n="nav.mobileTech">96.8% 생세포 기술 (AS Medical CPC)</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-brand-muted"></i>
+        </button>
+        <button onclick="mobileNavClick('#programs')" class="text-left py-2.5 text-slate-200 hover:text-brand-gold flex items-center justify-between border-b border-brand-border/40">
+          <span data-i18n="nav.mobilePrograms">치료 프로그램 (후생성 인가)</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-brand-muted"></i>
+        </button>
+        <button onclick="mobileNavClick('#global-loop')" class="text-left py-2.5 text-slate-200 hover:text-brand-gold flex items-center justify-between border-b border-brand-border/40">
+          <span data-i18n="nav.mobileLoop">한·일 글로벌 원스톱 루프</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-brand-muted"></i>
+        </button>
+        <button onclick="mobileNavClick('#clinical-cases')" class="text-left py-2.5 text-slate-200 hover:text-brand-gold flex items-center justify-between border-b border-brand-border/40">
+          <span data-i18n="nav.mobileCases">임상 증례 & 바이오마커</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-brand-muted"></i>
+        </button>
+        <button onclick="mobileNavClick('#vip-reservation')" class="text-left py-2.5 text-brand-goldLight font-bold flex items-center justify-between">
+          <span data-i18n="nav.mobileReserve">VIP 비공개 상담 예약</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-brand-gold"></i>
+        </button>
+      </div>
+      <div class="pt-3">
+        <button onclick="mobileNavClick('#vip-reservation')" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-brand-goldDark via-brand-gold to-brand-goldLight text-brand-dark font-extrabold text-sm tracking-wider uppercase shadow-gold-sm">
+          <span data-i18n="nav.mobileCtaBtn">VIP 1:1 비공개 상담 신청</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="pt-20">
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="relative min-h-[94vh] flex items-center justify-center py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-[#030712] overflow-hidden" id="hero-section">
+      <!-- Luxury Black Pearl & Regenerative Stem Cell Imagery Layer -->
+      <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+        <!-- 3D Cellular Regenerative Microscopy Background Visual -->
+        <img 
+          src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=2600&q=85" 
+          alt="Regenerative Medicine Stem Cells and Cellular Matrix" 
+          referrerPolicy="no-referrer"
+          class="w-full h-full object-cover object-center opacity-35 scale-105 filter contrast-125 saturate-[0.8] mix-blend-screen"
+        />
+
+        <!-- Deep Obsidian & Black Pearl Luster Gradients -->
+        <div class="absolute inset-0 bg-gradient-to-b from-[#030712]/95 via-[#060D1F]/85 to-[#030712]"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_rgba(197,168,128,0.18)_0%,_rgba(6,13,31,0.5)_55%,_#030712_100%)]"></div>
+        
+        <!-- Bioluminescent Stem Cell Glowing Particles & Light Flares -->
+        <div class="absolute top-1/4 left-1/4 w-[420px] h-[420px] rounded-full bg-brand-gold/15 blur-[100px] animate-pulse" style="animation-duration: 6s;"></div>
+        <div class="absolute bottom-1/4 right-1/5 w-[500px] h-[500px] rounded-full bg-[#1A365D]/35 blur-[120px] pointer-events-none"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-[radial-gradient(ellipse,_rgba(235,217,192,0.12)_0%,_transparent_70%)] blur-2xl pointer-events-none"></div>
+
+        <!-- Micro-Scale Bio Matrix Grid Texture -->
+        <div class="absolute inset-0 opacity-[0.04] bg-[radial-gradient(#EBD9C0_1.2px,transparent_1.2px)] [background-size:28px_28px]"></div>
+      </div>
+
+      <div class="relative max-w-5xl mx-auto text-center z-10">
+        
+        <!-- Verification Pill -->
+        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full badge-gold mb-8 shadow-gold-sm">
+          <i data-lucide="shield-check" class="w-4 h-4 text-brand-goldLight"></i>
+          <span class="text-xs sm:text-sm font-semibold tracking-wide" data-i18n="hero.badge">일본 후생노동성 제2종 공식 인가 텐진 홀리스틱 뷰티 클리닉 파트너십</span>
+        </div>
+
+        <!-- Main Headline -->
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.35] sm:leading-[1.25] mt-6 sm:mt-8 mb-8">
+          <span class="block text-slate-100 break-keep mb-5 sm:mb-6" data-i18n="hero.title1">단 4시간, 96.8% 생세포의 기적 —</span>
+          <span class="block text-gold-gradient font-serif font-bold italic break-keep px-1 pt-3 sm:pt-4 pb-1 mt-2" data-i18n="hero.title2" data-i18n-html="true">한·일 최고 권위가 보증하는<br />VVIP 재생의학</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="max-w-3xl mx-auto text-slate-300 text-base sm:text-lg lg:text-xl font-normal leading-relaxed mb-10" data-i18n="hero.desc" data-i18n-html="true">
+          동결로 인한 세포 손실 없이, <strong class="text-brand-goldLight font-semibold">AS Medical Support CPC의 3D 부직포 추출법</strong>으로 살아있는 <strong class="text-brand-goldLight font-semibold">96.8% 신선 생세포</strong>를 당일 정밀 투여합니다.<br class="hidden sm:inline" />
+          대한줄기세포치료학회장 김응석 원장의 1:1 사전 정밀 스크리닝 듀얼 게이트 시스템.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+          <button onclick="smoothScrollTo('#vip-reservation')" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-brand-goldDark via-brand-gold to-brand-goldLight text-brand-dark font-extrabold text-base tracking-wide shadow-gold-lg hover:shadow-gold-sm transform hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2" id="hero-primary-cta">
+            <i data-lucide="calendar-check" class="w-5 h-5"></i>
+            <span data-i18n="hero.primaryCta">VIP 1:1 비공개 상담 신청</span>
+          </button>
+          
+          <button onclick="smoothScrollTo('#programs')" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-brand-surface/90 hover:bg-brand-card text-brand-platinum border border-brand-borderGold font-semibold text-base transition-all flex items-center justify-center gap-2 shadow-sm" id="hero-secondary-cta">
+            <i data-lucide="activity" class="w-5 h-5 text-brand-gold"></i>
+            <span data-i18n="hero.secondaryCta">3대 핵심 치료 프로그램 보기</span>
+          </button>
+        </div>
+
+        <!-- Key Trust Statistics Bar -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 pt-8 border-t border-brand-borderGold/50">
+          
+          <div class="p-4 sm:p-5 rounded-2xl bg-[#081326]/85 border border-brand-borderGold/70 backdrop-blur-md shadow-card-elevated hover:border-brand-gold transition-all group">
+            <div class="text-2xl sm:text-3xl font-extrabold text-brand-goldLight font-serif group-hover:scale-105 transition-transform" data-i18n="hero.stat1Val">96.8%</div>
+            <div class="text-xs text-slate-300 mt-1 font-medium" data-i18n="hero.stat1Lbl">생세포 생존율 (무동결 3D)</div>
+          </div>
+
+          <div class="p-4 sm:p-5 rounded-2xl bg-[#081326]/85 border border-brand-borderGold/70 backdrop-blur-md shadow-card-elevated hover:border-brand-gold transition-all group">
+            <div class="text-2xl sm:text-3xl font-extrabold text-brand-goldLight font-serif group-hover:scale-105 transition-transform" data-i18n="hero.stat2Val">Class 2</div>
+            <div class="text-xs text-slate-300 mt-1 font-medium" data-i18n="hero.stat2Lbl">후생성 제2종 정식 인가</div>
+          </div>
+
+          <div class="p-4 sm:p-5 rounded-2xl bg-[#081326]/85 border border-brand-borderGold/70 backdrop-blur-md shadow-card-elevated hover:border-brand-gold transition-all group">
+            <div class="text-2xl sm:text-3xl font-extrabold text-brand-goldLight font-serif group-hover:scale-105 transition-transform" data-i18n="hero.stat3Val">Dual-Gate</div>
+            <div class="text-xs text-slate-300 mt-1 font-medium" data-i18n="hero.stat3Lbl">한·일 2중 정밀 사전 스크리닝</div>
+          </div>
+
+          <div class="p-4 sm:p-5 rounded-2xl bg-[#081326]/85 border border-brand-borderGold/70 backdrop-blur-md shadow-card-elevated hover:border-brand-gold transition-all group">
+            <div class="text-2xl sm:text-3xl font-extrabold text-brand-goldLight font-serif group-hover:scale-105 transition-transform" data-i18n="hero.stat4Val">AS Medical</div>
+            <div class="text-xs text-slate-300 mt-1 font-medium" data-i18n="hero.stat4Lbl">CPC 글로벌 세포가공 배양 파트너</div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ================= SECTION 1: 의료진 및 학술적 권위 ================= -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 bg-brand-darker border-t border-brand-border" id="authority">
+      <div class="max-w-7xl mx-auto">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full badge-gold text-xs font-semibold uppercase tracking-wider mb-3" data-i18n="authority.pill">
+            Academic & Clinical Authority
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-4" data-i18n="authority.title">
+            한·일 최고 권위의 재생의학 석학 의료진
+          </h2>
+          <p class="text-slate-300 text-base" data-i18n="authority.desc">
+            대한줄기세포치료학회 회장 김응석 원장의 1:1 사전 정밀 스크리닝과 일본 후생노동성 인가 텐진 홀리스틱 뷰티 클리닉의 완벽한 융합.
+          </p>
+        </div>
+
+        <!-- Medical Authority Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
+          
+          <!-- Doctor 1: Dr. Kim Eung-seok -->
+          <div class="rounded-3xl bg-brand-surface border-2 border-brand-borderGold p-7 sm:p-9 gold-border-glow flex flex-col justify-between shadow-card-elevated" id="doctor-card-kim">
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-gold/30 to-brand-card flex items-center justify-center border border-brand-gold text-brand-goldLight">
+                  <i data-lucide="award" class="w-7 h-7"></i>
+                </div>
+                <span class="text-xs px-3 py-1 rounded-full bg-brand-gold/15 text-brand-goldLight border border-brand-gold/40 font-semibold" data-i18n="authority.doc1Role">한국 사전 총괄의</span>
+              </div>
+              <h3 class="text-2xl font-bold text-white mb-1" data-i18n="authority.doc1Name">김응석 원장 (Dr. Kim Eung-seok)</h3>
+              <p class="text-xs text-brand-goldLight font-serif font-semibold mb-4" data-i18n="authority.doc1Title">내과 전문의 · 대한줄기세포치료학회 회장</p>
+              
+              <div class="p-3.5 rounded-xl bg-brand-dark/80 border border-brand-borderGold mb-5 text-xs text-brand-goldLight font-medium" data-i18n="authority.doc1Quote">
+                "1:1 Pre-screening Dual-Gate System 창안"
+              </div>
+
+              <ul class="space-y-2.5 text-xs sm:text-sm text-slate-200 border-t border-brand-border/80 pt-4">
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                  <span data-i18n="authority.doc1P1" data-i18n-html="true"><strong>대한줄기세포치료학회 회장</strong> (현직)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                  <span data-i18n="authority.doc1P2" data-i18n-html="true">내과 전문의로서 <strong>대사·심혈관·자가면역 바이오마커 1:1 사전 정밀 스크리닝</strong></span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                  <span data-i18n="authority.doc1P3">환자별 최적 세포 투여량 및 표적 경로 사전 맞춤 설계</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                  <span data-i18n="authority.doc1P4">시술 후 1·3·6개월 바이오마커 추적 분석 리포트 전담</span>
+                </li>
+              </ul>
+            </div>
+            <div class="mt-6 pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-slate-400">
+              <span data-i18n="authority.specialtyLbl">전문 분과</span>
+              <span class="font-mono text-brand-goldLight" data-i18n="authority.specialtyVal">내과 / 줄기세포재생의학</span>
+            </div>
+          </div>
+
+          <!-- Doctor 2 & Clinic: Tenjin Holistic Beauty Clinic (Japan MHLW Class 2) -->
+          <div class="rounded-3xl bg-brand-surface border-2 border-brand-borderGold p-7 sm:p-9 gold-border-glow flex flex-col justify-between shadow-card-elevated" id="doctor-card-tenjin">
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-gold/30 to-brand-card flex items-center justify-center border border-brand-gold text-brand-goldLight">
+                  <i data-lucide="building-2" class="w-7 h-7"></i>
+                </div>
+                <span class="text-xs px-3 py-1 rounded-full bg-brand-gold/15 text-brand-goldLight border border-brand-gold/40 font-semibold" data-i18n="authority.doc2Role">일본 현지 시술 클리닉</span>
+              </div>
+              <h3 class="text-2xl font-bold text-white mb-1" data-i18n="authority.doc2Name">텐진 홀리스틱 뷰티 클리닉</h3>
+              <p class="text-xs text-brand-goldLight font-serif font-semibold mb-4" data-i18n="authority.doc2Title">후쿠오카 텐진 · 일본 후생노동성 제2종 정식 인가</p>
+              
+              <div class="p-3.5 rounded-xl bg-brand-dark/80 border border-brand-borderGold mb-5 text-xs text-brand-goldLight font-medium" data-i18n="authority.doc2Quote">
+                후생성 계획번호: PB7230009 / PB7200020
+              </div>
+
+              <ul class="space-y-2.5 text-xs sm:text-sm text-slate-200 border-t border-brand-border/80 pt-4">
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                  <span data-i18n="authority.doc2P1" data-i18n-html="true"><strong>일본 재생의료등 안전성확보법 제2종 공식 인가</strong></span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                  <span data-i18n="authority.doc2P2">일본 최고 수준의 무균 수술실 및 VVIP 프라이빗 회복 스위트 룸 완비</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                  <span data-i18n="authority.doc2P3">자가 지방 추출부터 정맥·국소 정밀 투여까지 4시간 다이렉트 완료</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                  <span data-i18n="authority.doc2P4">후쿠오카 공항 직결 VIP 전담 리무진 의전 및 1:1 한국인 의료 통역</span>
+                </li>
+              </ul>
+            </div>
+            <div class="mt-6 pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-slate-400">
+              <span data-i18n="authority.locationLbl">위치</span>
+              <span class="font-mono text-brand-goldLight" data-i18n="authority.locationVal">후쿠오카시 텐진 (Fukuoka Tenjin)</span>
+            </div>
+          </div>
+
+          <!-- Doctor 3 / Partner: AS Medical Support CPC -->
+          <div class="rounded-3xl bg-brand-surface border-2 border-brand-borderGold p-7 sm:p-9 gold-border-glow flex flex-col justify-between shadow-card-elevated" id="doctor-card-asmedical">
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-gold/30 to-brand-card flex items-center justify-center border border-brand-gold text-brand-goldLight">
+                  <i data-lucide="microscope" class="w-7 h-7"></i>
+                </div>
+                <span class="text-xs px-3 py-1 rounded-full bg-brand-gold/15 text-brand-goldLight border border-brand-gold/40 font-semibold" data-i18n="authority.doc3Role">공식 CPC 배양 파트너</span>
+              </div>
+              <h3 class="text-2xl font-bold text-white mb-1" data-i18n="authority.doc3Name">AS Medical Support CPC</h3>
+              <p class="text-xs text-brand-goldLight font-serif font-semibold mb-4" data-i18n="authority.doc3Title">일본 후생노동성 특정세포가공물 제조허가 시설</p>
+              
+              <div class="p-3.5 rounded-xl bg-brand-dark/80 border border-brand-borderGold mb-5 text-xs text-brand-goldLight font-medium" data-i18n="authority.doc3Quote">
+                특허 기술: 3D 부직포 고순도 생세포 추출법
+              </div>
+
+              <ul class="space-y-2.5 text-xs sm:text-sm text-slate-200 border-t border-brand-border/80 pt-4">
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                  <span data-i18n="authority.doc3P1" data-i18n-html="true"><strong>96.8% 평균 생세포 생존율</strong> 공인 FACS 계측 보증</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                  <span data-i18n="authority.doc3P2">Class 100 무균 클린룸 GMP 배양 시설 완비</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                  <span data-i18n="authority.doc3P3">동결제(DMSO) 없는 100% 신선 생세포 즉각 분리 공정</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                  <span data-i18n="authority.doc3P4">국제 표준 ISO 14644-1 인증 세포 가공 센터</span>
+                </li>
+              </ul>
+            </div>
+            <div class="mt-6 pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-slate-400">
+              <span data-i18n="authority.qualityLbl">품질 기준</span>
+              <span class="font-mono text-brand-goldLight" data-i18n="authority.qualityVal">GMP Class 100 / ISO 5</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 1:1 Pre-screening Dual Gate Banner -->
+        <div class="rounded-3xl bg-gradient-to-r from-brand-surface via-brand-card to-brand-surface border-2 border-brand-borderGold p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 shadow-card-elevated">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-2xl bg-brand-gold/20 flex items-center justify-center text-brand-goldLight shrink-0 border border-brand-gold/50">
+              <i data-lucide="shield-alert" class="w-7 h-7"></i>
+            </div>
+            <div>
+              <h4 class="text-white font-bold text-base sm:text-lg" data-i18n="authority.dualGateTitle">김응석 회장의 1:1 Pre-screening 듀얼 게이트(Dual-Gate) 시스템이란?</h4>
+              <p class="text-xs sm:text-sm text-slate-300" data-i18n="authority.dualGateDesc" data-i18n-html="true">
+                무분별한 시술을 지양하고, <strong>[Gate 1]</strong> 한국 내과 정밀 혈액·면역 스크리닝을 통해 시술 적합성을 엄격히 판정 후 <strong>[Gate 2]</strong> 일본 텐진 클리닉에서 1:1 맞춤 프로토콜로 안전하게 시술하는 국내 유일의 최고 안전 검증 체계입니다.
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2.5 shrink-0">
+            <span class="px-3.5 py-1.5 rounded-xl bg-brand-darker text-xs font-mono text-brand-goldLight border border-brand-borderGold" data-i18n="authority.gate1Badge">Gate 1: 서울 정밀 내과 스크리닝</span>
+            <span class="px-3.5 py-1.5 rounded-xl bg-brand-darker text-xs font-mono text-brand-goldLight border border-brand-borderGold" data-i18n="authority.gate2Badge">Gate 2: 일본 텐진 96.8% 생세포 시술</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ================= SECTION 2: 96.8% 생세포 기술 (AS Medical Support CPC) ================= -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 bg-brand-dark relative" id="technology">
+      <div class="max-w-7xl mx-auto">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full badge-gold text-xs font-semibold uppercase tracking-wider mb-3">
+            AS Medical Support CPC Bio-Technology
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-4">
+            왜 동결 세포가 아닌 <span class="text-gold-gradient font-serif font-bold">96.8% 신선 생세포</span>인가?
+          </h2>
+          <p class="text-slate-300 text-base">
+            AS Medical Support CPC의 특허받은 <strong>3D 부직포 추출법(3D Non-woven Fabric Extraction)</strong>으로 세포 파괴와 화학 동결제(DMSO) 손상을 완전히 극복했습니다.
+          </p>
+        </div>
+
+        <!-- Technology Core Feature Cards -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-16">
+          
+          <div class="p-6 rounded-2xl bg-brand-surface border border-brand-borderGold">
+            <div class="w-12 h-12 rounded-xl bg-brand-card flex items-center justify-center text-brand-goldLight mb-4 border border-brand-border">
+              <i data-lucide="layers" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">3D 부직포 입체 추출 기술</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              기존 원심분리 방식의 물리적 전단 응력(Shear Stress)으로 인한 세포 파괴를 방지하고, 3차원 다공성 부직포 필터 매트릭스를 통해 고활성 미분화 줄기세포만을 부드럽고 온전하게 분리합니다.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-brand-surface border border-brand-borderGold">
+            <div class="w-12 h-12 rounded-xl bg-brand-card flex items-center justify-center text-brand-goldLight mb-4 border border-brand-border">
+              <i data-lucide="activity" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">96.8% 공인 생존율 (FACS 검증)</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              추출 후 영하 196도로 얼리지 않고 4시간 이내 즉시 환자에게 투여하여 미토콘드리아 호흡 활성 및 텔로미어 손상을 원천적으로 보존합니다.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-brand-surface border border-brand-borderGold">
+            <div class="w-12 h-12 rounded-xl bg-brand-card flex items-center justify-center text-brand-goldLight mb-4 border border-brand-border">
+              <i data-lucide="sparkles" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">파라크라인 성장인자 3.8배</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              살아있는 신선 생세포가 혈관 및 타겟 조직에 도달하는 즉시 고농도 재생 인자(VEGF, HGF, IGF-1)를 폭발적으로 분비하여 빠른 자가 치유를 유도합니다.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Comparison Table / Matrix -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+          
+          <!-- Left: RPC Fresh Live Cells -->
+          <div class="rounded-3xl bg-gradient-to-b from-brand-card to-brand-surface border-2 border-brand-borderGold p-7 sm:p-9 shadow-card-elevated relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-gradient-to-l from-brand-gold to-brand-goldDark text-brand-dark text-[11px] font-extrabold px-5 py-2 rounded-bl-2xl uppercase tracking-wider">
+              RPC 프리미엄 표준
+            </div>
+            
+            <div class="flex items-center gap-3.5 mb-6">
+              <div class="w-12 h-12 rounded-xl bg-brand-gold/20 text-brand-goldLight flex items-center justify-center border border-brand-gold/40">
+                <i data-lucide="zap" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-white">AS Medical 96.8% 신선 생세포</h3>
+                <p class="text-xs text-brand-goldLight font-medium">3D 부직포 추출 & 4시간 무동결 다이렉트 이식</p>
+              </div>
+            </div>
+
+            <div class="space-y-4 text-sm text-slate-200">
+              <div class="flex items-start gap-3 p-4 rounded-xl bg-brand-darker/80 border border-brand-borderGold">
+                <div class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-semibold text-white">평균 세포 생존율 96.8% 보존</div>
+                  <div class="text-xs text-slate-300 mt-1">추출 직후 무동결 상태로 배양하여 세포막 파열 및 미토콘드리아 손상 0%</div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 p-4 rounded-xl bg-brand-darker/80 border border-brand-borderGold">
+                <div class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-semibold text-white">화학 동결제 (DMSO) 100% 무사용</div>
+                  <div class="text-xs text-slate-300 mt-1">독성 보존제 노출이 없어 혈관 내 주입 시 염증, 오한 및 부작용 원천 배제</div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 p-4 rounded-xl bg-brand-darker/80 border border-brand-borderGold">
+                <div class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-semibold text-white">3D 부직포 필터로 SVF 순도 극대화</div>
+                  <div class="text-xs text-slate-300 mt-1">혈구 불순물을 완벽히 정제하여 고활성 줄기세포 밀도 3.2배 향상</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Conventional Frozen Cells -->
+          <div class="rounded-3xl bg-brand-surface border border-brand-border p-7 sm:p-9 opacity-85">
+            <div class="flex items-center gap-3.5 mb-6">
+              <div class="w-12 h-12 rounded-xl bg-slate-800 text-slate-400 flex items-center justify-center">
+                <i data-lucide="snowflake" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-slate-300">일반 시중 동결 보존 줄기세포</h3>
+                <p class="text-xs text-slate-400">질소탱크 보존 후 해동 방식</p>
+              </div>
+            </div>
+
+            <div class="space-y-4 text-sm text-slate-400">
+              <div class="flex items-start gap-3 p-4 rounded-xl bg-brand-darker/50 border border-brand-border/60">
+                <div class="w-6 h-6 rounded-full bg-rose-500/20 text-rose-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="x" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-semibold text-slate-300">해동 시 생존율 40~60%로 급감</div>
+                  <div class="text-xs text-slate-400 mt-1">동결-해동 충격으로 인한 세포막 파괴 및 유전체 미세 변성 위험</div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 p-4 rounded-xl bg-brand-darker/50 border border-brand-border/60">
+                <div class="w-6 h-6 rounded-full bg-rose-500/20 text-rose-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="x" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-semibold text-slate-300">화학 동결제 (DMSO) 잔류 가능성</div>
+                  <div class="text-xs text-slate-400 mt-1">세포 세척 과정에서도 미량 잔류하여 혈관 수축 및 피로 유발 가능</div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 p-4 rounded-xl bg-brand-darker/50 border border-brand-border/60">
+                <div class="w-6 h-6 rounded-full bg-rose-500/20 text-rose-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="x" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-semibold text-slate-300">세포 활성도 및 분화력 현저한 저하</div>
+                  <div class="text-xs text-slate-400 mt-1">체내 투여 후 70% 이상의 세포가 타겟 장기에 도달 전 대식세포에 의해 소멸</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 4-Step Process Timeline -->
+        <div class="p-8 sm:p-10 rounded-3xl bg-brand-surface border border-brand-borderGold shadow-sm">
+          <h4 class="text-center text-lg sm:text-xl font-bold text-white mb-8">
+            단 4시간 무동결 원스톱 프로세스 (4-Hour Live Protocol)
+          </h4>
+          <div class="grid grid-cols-1 md:grid-cols-4 gap-6 relative">
+            
+            <div class="flex flex-col items-center text-center p-5 rounded-2xl bg-brand-darker/70 border border-brand-borderGold">
+              <div class="w-10 h-10 rounded-full bg-brand-gold/20 text-brand-goldLight font-bold text-sm flex items-center justify-center mb-3 border border-brand-gold/40">
+                01
+              </div>
+              <h5 class="text-white font-semibold text-sm mb-1">최소 침습 추출</h5>
+              <p class="text-xs text-slate-300">텐진 클리닉 전담 집도의가 15분 내 고품질 자가 지방 안전 채취</p>
+            </div>
+
+            <div class="flex flex-col items-center text-center p-5 rounded-2xl bg-brand-darker/70 border border-brand-borderGold">
+              <div class="w-10 h-10 rounded-full bg-brand-gold/20 text-brand-goldLight font-bold text-sm flex items-center justify-center mb-3 border border-brand-gold/40">
+                02
+              </div>
+              <h5 class="text-white font-semibold text-sm mb-1">3D 부직포 초정밀 분리</h5>
+              <p class="text-xs text-slate-300">AS Medical CPC 무균 클린룸에서 SVF 및 생세포 손상 없이 분리</p>
+            </div>
+
+            <div class="flex flex-col items-center text-center p-5 rounded-2xl bg-brand-darker/70 border border-brand-borderGold">
+              <div class="w-10 h-10 rounded-full bg-brand-gold/20 text-brand-goldLight font-bold text-sm flex items-center justify-center mb-3 border border-brand-gold/40">
+                03
+              </div>
+              <h5 class="text-white font-semibold text-sm mb-1">96.8% 활성화 검증</h5>
+              <p class="text-xs text-slate-300">유세포 분석기(FACS)를 통해 실시간 생존율 96.8% 즉시 확인</p>
+            </div>
+
+            <div class="flex flex-col items-center text-center p-5 rounded-2xl bg-brand-darker/70 border border-brand-borderGold">
+              <div class="w-10 h-10 rounded-full bg-brand-gold/20 text-brand-goldLight font-bold text-sm flex items-center justify-center mb-3 border border-brand-gold/40">
+                04
+              </div>
+              <h5 class="text-white font-semibold text-sm mb-1">표적 정밀 투여</h5>
+              <p class="text-xs text-slate-300">정맥 및 국소 타겟 부위로 100% 신선 생세포 즉각 주입 및 회복</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ================= SECTION 3: 치료 프로그램 (3대 핵심 모달 지원) ================= -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 bg-brand-darker border-t border-brand-border" id="programs">
+      <div class="max-w-7xl mx-auto">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full badge-gold text-xs font-semibold uppercase tracking-wider mb-3">
+            MHLW Authorized Programs
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-4">
+            일본 후생노동성 인가 3대 정밀 재생 치료
+          </h2>
+          <p class="text-slate-300 text-base">
+            카드를 클릭하시면 공인 인가번호, 주요 바이오마커 임상 데이터, 세부 프로토콜 명세를 확인하실 수 있습니다.
+          </p>
+        </div>
+
+        <!-- 3 Major Program Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          
+          <!-- Program Card 1: Metabolic -->
+          <div onclick="openProgramModal('metabolic')" class="cursor-pointer group rounded-3xl bg-brand-surface border border-brand-borderGold hover:border-brand-gold p-7 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 hover:shadow-card-elevated" id="card-program-metabolic">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full bg-brand-gold/15 text-brand-goldLight text-xs font-mono font-bold border border-brand-gold/30">
+                  인가 PB7230009
+                </span>
+                <span class="text-xs text-slate-300">제2종 재생의료</span>
+              </div>
+
+              <div class="w-12 h-12 rounded-2xl bg-brand-card flex items-center justify-center text-brand-goldLight mb-4 group-hover:scale-110 transition-transform border border-brand-border">
+                <i data-lucide="heart-pulse" class="w-6 h-6"></i>
+              </div>
+
+              <h3 class="text-xl font-bold text-white mb-2 group-hover:text-brand-goldLight transition-colors">
+                대사질환 당뇨·간기능 재생
+              </h3>
+              <p class="text-xs text-slate-300 mb-6 line-clamp-2">
+                인슐린 저항성 개선, 비알코올성 지방간(NAFLD) 및 간경변 수치 정상화, 췌장 베타세포 회복.
+              </p>
+
+              <!-- Biomarker Snippet -->
+              <div class="p-4 rounded-xl bg-brand-darker/90 border border-brand-borderGold space-y-2 text-xs mb-6">
+                <div class="flex justify-between items-center">
+                  <span class="text-slate-400">HbA1c (당화혈색소)</span>
+                  <span class="font-bold text-emerald-400">8.8% → 6.1%</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="text-slate-400">AST / ALT 간수치</span>
+                  <span class="font-bold text-emerald-400">78/84 → 24/22 U/L</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-brand-goldLight font-semibold">
+              <span>상세 바이오마커 데이터 보기</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </div>
+          </div>
+
+          <!-- Program Card 2: Dermal -->
+          <div onclick="openProgramModal('dermal')" class="cursor-pointer group rounded-3xl bg-brand-surface border border-brand-borderGold hover:border-brand-gold p-7 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 hover:shadow-card-elevated" id="card-program-dermal">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full bg-brand-gold/15 text-brand-goldLight text-xs font-mono font-bold border border-brand-gold/30">
+                  인가 PB7200020
+                </span>
+                <span class="text-xs text-slate-300">제3종 재생의료</span>
+              </div>
+
+              <div class="w-12 h-12 rounded-2xl bg-brand-card flex items-center justify-center text-brand-goldLight mb-4 group-hover:scale-110 transition-transform border border-brand-border">
+                <i data-lucide="sparkles" class="w-6 h-6"></i>
+              </div>
+
+              <h3 class="text-xl font-bold text-white mb-2 group-hover:text-brand-goldLight transition-colors">
+                진피 줄기세포 피부 안티에이징
+              </h3>
+              <p class="text-xs text-slate-300 mb-6 line-clamp-2">
+                자가 진피 섬유아세포 재건, 콜라겐 3중 밀도 복원, 깊은 주름 및 노화 피부 장벽의 근본적 재생.
+              </p>
+
+              <!-- Biomarker Snippet -->
+              <div class="p-4 rounded-xl bg-brand-darker/90 border border-brand-borderGold space-y-2 text-xs mb-6">
+                <div class="flex justify-between items-center">
+                  <span class="text-slate-400">VAS 탄력 만족도</span>
+                  <span class="font-bold text-emerald-400">9.4 / 10.0</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="text-slate-400">진피 치밀도 향상</span>
+                  <span class="font-bold text-emerald-400">+340% 증가</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-brand-goldLight font-semibold">
+              <span>상세 바이오마커 데이터 보기</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </div>
+          </div>
+
+          <!-- Program Card 3: NK Immunotherapy -->
+          <div onclick="openProgramModal('nk')" class="cursor-pointer group rounded-3xl bg-brand-surface border border-brand-borderGold hover:border-brand-gold p-7 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 hover:shadow-card-elevated" id="card-program-nk">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full bg-brand-gold/15 text-brand-goldLight text-xs font-mono font-bold border border-brand-gold/30">
+                  인가 PB7230008
+                </span>
+                <span class="text-xs text-slate-300">제3종 재생의료</span>
+              </div>
+
+              <div class="w-12 h-12 rounded-2xl bg-brand-card flex items-center justify-center text-brand-goldLight mb-4 group-hover:scale-110 transition-transform border border-brand-border">
+                <i data-lucide="shield-alert" class="w-6 h-6"></i>
+              </div>
+
+              <h3 class="text-xl font-bold text-white mb-2 group-hover:text-brand-goldLight transition-colors">
+                초고활성 NK 면역세포 치료
+              </h3>
+              <p class="text-xs text-slate-300 mb-6 line-clamp-2">
+                자가 NK세포 20억~50억 개 2주 무균 고순도 대량 증식, 암세포 및 변이세포 살상능 8배 극대화.
+              </p>
+
+              <!-- Biomarker Snippet -->
+              <div class="p-4 rounded-xl bg-brand-darker/90 border border-brand-borderGold space-y-2 text-xs mb-6">
+                <div class="flex justify-between items-center">
+                  <span class="text-slate-400">NK 세포 활성도</span>
+                  <span class="font-bold text-emerald-400">210 → 1,850 pg/mL</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="text-slate-400">IFN-γ 분비능</span>
+                  <span class="font-bold text-emerald-400">7.2배 증가</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs text-brand-goldLight font-semibold">
+              <span>상세 바이오마커 데이터 보기</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ================= SECTION 4: 글로벌 루프 (원스톱 VIP 케어) ================= -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 bg-brand-dark border-t border-brand-border" id="global-loop">
+      <div class="max-w-7xl mx-auto">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full badge-gold text-xs font-semibold uppercase tracking-wider mb-3">
+            Global VIP Concierge Loop
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-4">
+            서울-후쿠오카 텐진 원스톱 프리미엄 루프
+          </h2>
+          <p class="text-slate-300 text-base">
+            한국 김응석 원장의 사전 정밀 문진부터 일본 텐진 홀리스틱 클리닉 시술, 귀국 후 사후 모니터링까지 전 일정을 완벽히 동행합니다.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 relative">
+          
+          <!-- Step 1 -->
+          <div class="p-7 rounded-3xl bg-brand-surface border border-brand-borderGold relative flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-brand-card text-brand-goldLight flex items-center justify-center mb-4 border border-brand-border">
+                <i data-lucide="stethoscope" class="w-6 h-6"></i>
+              </div>
+              <div class="text-xs font-mono text-brand-goldLight mb-1">STEP 01 (SEOUL)</div>
+              <h3 class="text-lg font-bold text-white mb-2">김응석 원장 1:1 사전 문진</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                혈액 바이오마커 분석 및 내과적 스크리닝을 통한 최적 시술 적합성 판정.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-brand-border/40 text-[11px] text-slate-400">
+              서울 VIP 상담실 (1~2시간)
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="p-7 rounded-3xl bg-brand-surface border border-brand-borderGold relative flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-brand-card text-brand-goldLight flex items-center justify-center mb-4 border border-brand-border">
+                <i data-lucide="plane" class="w-6 h-6"></i>
+              </div>
+              <div class="text-xs font-mono text-brand-goldLight mb-1">STEP 02 (VIP TRANSIT)</div>
+              <h3 class="text-lg font-bold text-white mb-2">패스트트랙 & 전담 의전</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                후쿠오카 공항 직결 VIP 리무진 픽업 및 전담 한국인 의료 통역관 1:1 에스코트.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-brand-border/40 text-[11px] text-slate-400">
+              후쿠오카 텐진 클리닉 직행
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="p-7 rounded-3xl bg-brand-surface border-2 border-brand-gold relative flex flex-col justify-between shadow-card-elevated">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-brand-gold/20 text-brand-goldLight flex items-center justify-center mb-4 border border-brand-gold/50">
+                <i data-lucide="dna" class="w-6 h-6"></i>
+              </div>
+              <div class="text-xs font-mono text-brand-goldLight mb-1">STEP 03 (TENJIN CLINIC)</div>
+              <h3 class="text-lg font-bold text-white mb-2">96.8% 생세포 당일 시술</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                AS Medical CPC 3D 분리 96.8% 생세포를 무동결 상태로 4시간 내 표적 투여.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-brand-border/40 text-[11px] text-brand-goldLight font-bold">
+              당일 4시간 내 완료 & 당일 회복
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="p-7 rounded-3xl bg-brand-surface border border-brand-borderGold relative flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-brand-card text-brand-goldLight flex items-center justify-center mb-4 border border-brand-border">
+                <i data-lucide="line-chart" class="w-6 h-6"></i>
+              </div>
+              <div class="text-xs font-mono text-brand-goldLight mb-1">STEP 04 (SEOUL FOLLOW-UP)</div>
+              <h3 class="text-lg font-bold text-white mb-2">정기 바이오마커 추적 리포트</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                귀국 후 1개월, 3개월, 6개월 주기적 혈액 및 세포 활성도 개선 리포트 전담 발행.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-brand-border/40 text-[11px] text-slate-400">
+              김응석 회장 전담 사후 케어
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ================= SECTION 5: 임상 증례 & 바이오마커 ================= -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 bg-brand-darker border-t border-brand-border" id="clinical-cases">
+      <div class="max-w-7xl mx-auto">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full badge-gold text-xs font-semibold uppercase tracking-wider mb-3">
+            Evidence-Based Clinical Records
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-4">
+            실제 환자 임상 증례 및 바이오마커 개선 데이터
+          </h2>
+          <p class="text-slate-300 text-base">
+            추측이 아닌 객관적인 혈액 및 조직 바이오마커 수치로 증명된 RPC의 독보적 치료 결과입니다.
+          </p>
+        </div>
+
+        <!-- Case Tabs -->
+        <div class="flex justify-center gap-2 sm:gap-4 mb-10 overflow-x-auto pb-2" id="case-tabs-container">
+          <button onclick="switchCaseTab('case1')" class="case-tab-btn active px-6 py-3 rounded-2xl text-xs sm:text-sm font-semibold border transition-all bg-brand-card text-brand-goldLight border-brand-gold shadow-gold-sm" id="btn-case-1">
+            증례 1: 중증 당뇨 & 간기능
+          </button>
+          <button onclick="switchCaseTab('case2')" class="case-tab-btn px-6 py-3 rounded-2xl text-xs sm:text-sm font-semibold border transition-all bg-brand-surface text-slate-400 border-brand-border hover:text-slate-200" id="btn-case-2">
+            증례 2: 안면 진피 노화 복원
+          </button>
+          <button onclick="switchCaseTab('case3')" class="case-tab-btn px-6 py-3 rounded-2xl text-xs sm:text-sm font-semibold border transition-all bg-brand-surface text-slate-400 border-brand-border hover:text-slate-200" id="btn-case-3">
+            증례 3: 초고활성 NK 면역재건
+          </button>
+        </div>
+
+        <!-- Case Tab Content Display -->
+        <div class="p-8 sm:p-10 rounded-3xl bg-brand-surface border border-brand-borderGold shadow-card-elevated" id="case-display-card">
+          
+          <!-- Case 1 Content -->
+          <div id="case-content-1" class="case-content block">
+            <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pb-6 border-b border-brand-border/60 mb-8">
+              <div>
+                <span class="text-xs font-mono text-brand-goldLight">CASE RECORD #M-2025-081</span>
+                <h3 class="text-2xl font-bold text-white mt-1">58세 남성 | 10년 난치성 제2형 당뇨 및 지방간염</h3>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1">인슐린 저항성 극복 및 간기능 정상화를 위한 자가 생세포 1억 2천만 개 표적 투여</p>
+              </div>
+              <div class="px-4 py-2 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-bold shrink-0">
+                치료 12주 후 인슐린 주사제 및 약물 70% 감축
+              </div>
+            </div>
+
+            <!-- Biomarker Charts / Gauges -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              
+              <div class="p-6 rounded-2xl bg-brand-darker/80 border border-brand-borderGold">
+                <div class="text-xs text-slate-400 mb-1">HbA1c (당화혈색소)</div>
+                <div class="flex items-baseline gap-3 my-2">
+                  <span class="text-slate-500 text-lg line-through">8.9%</span>
+                  <span class="text-3xl font-extrabold text-emerald-400 font-serif">5.9%</span>
+                </div>
+                <div class="w-full bg-brand-card h-2 rounded-full overflow-hidden mt-3">
+                  <div class="bg-gradient-to-r from-brand-gold to-emerald-400 h-full rounded-full" style="width: 85%"></div>
+                </div>
+                <div class="text-[11px] text-emerald-400 mt-2 font-medium">정상 범위(5.7% 미만) 근접 도달</div>
+              </div>
+
+              <div class="p-6 rounded-2xl bg-brand-darker/80 border border-brand-borderGold">
+                <div class="text-xs text-slate-400 mb-1">AST / ALT (간 손상 지표)</div>
+                <div class="flex items-baseline gap-3 my-2">
+                  <span class="text-slate-500 text-lg line-through">84/92</span>
+                  <span class="text-3xl font-extrabold text-emerald-400 font-serif">22/20</span>
+                </div>
+                <div class="w-full bg-brand-card h-2 rounded-full overflow-hidden mt-3">
+                  <div class="bg-gradient-to-r from-brand-gold to-emerald-400 h-full rounded-full" style="width: 90%"></div>
+                </div>
+                <div class="text-[11px] text-emerald-400 mt-2 font-medium">완전 정상 수치 회복 (지방간염 소실)</div>
+              </div>
+
+              <div class="p-6 rounded-2xl bg-brand-darker/80 border border-brand-borderGold">
+                <div class="text-xs text-slate-400 mb-1">HOMA-IR (인슐린 저항성)</div>
+                <div class="flex items-baseline gap-3 my-2">
+                  <span class="text-slate-500 text-lg line-through">4.2</span>
+                  <span class="text-3xl font-extrabold text-emerald-400 font-serif">1.6</span>
+                </div>
+                <div class="w-full bg-brand-card h-2 rounded-full overflow-hidden mt-3">
+                  <div class="bg-gradient-to-r from-brand-gold to-emerald-400 h-full rounded-full" style="width: 80%"></div>
+                </div>
+                <div class="text-[11px] text-emerald-400 mt-2 font-medium">췌장 인슐린 민감도 62% 개선</div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Case 2 Content (Hidden by Default) -->
+          <div id="case-content-2" class="case-content hidden">
+            <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pb-6 border-b border-brand-border/60 mb-8">
+              <div>
+                <span class="text-xs font-mono text-brand-goldLight">CASE RECORD #D-2025-114</span>
+                <h3 class="text-2xl font-bold text-white mt-1">47세 여성 | 급격한 안면 탄력 상실 및 심부 진피 위축</h3>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1">자가 섬유아세포 및 미분화 생세포 안면 전층 3D 정밀 멀티레이어 주입</p>
+              </div>
+              <div class="px-4 py-2 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-bold shrink-0">
+                초음파 진피 두께 42% 증가 확인
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div class="p-6 rounded-2xl bg-brand-darker/80 border border-brand-borderGold">
+                <div class="text-xs text-slate-400 mb-1">초음파 진피 치밀도 (Density)</div>
+                <div class="flex items-baseline gap-3 my-2">
+                  <span class="text-slate-500 text-lg line-through">42 unit</span>
+                  <span class="text-3xl font-extrabold text-emerald-400 font-serif">+340%</span>
+                </div>
+                <div class="w-full bg-brand-card h-2 rounded-full overflow-hidden mt-3">
+                  <div class="bg-gradient-to-r from-brand-gold to-emerald-400 h-full rounded-full" style="width: 95%"></div>
+                </div>
+                <div class="text-[11px] text-emerald-400 mt-2 font-medium">콜라겐·엘라스틴 기질층 완벽 복원</div>
+              </div>
+
+              <div class="p-6 rounded-2xl bg-brand-darker/80 border border-brand-borderGold">
+                <div class="text-xs text-slate-400 mb-1">VAS 시각통증/탄력 지수</div>
+                <div class="flex items-baseline gap-3 my-2">
+                  <span class="text-slate-500 text-lg line-through">3.2 / 10</span>
+                  <span class="text-3xl font-extrabold text-emerald-400 font-serif">9.4 / 10</span>
+                </div>
+                <div class="w-full bg-brand-card h-2 rounded-full overflow-hidden mt-3">
+                  <div class="bg-gradient-to-r from-brand-gold to-emerald-400 h-full rounded-full" style="width: 94%"></div>
+                </div>
+                <div class="text-[11px] text-emerald-400 mt-2 font-medium">환자 주관적 탄력 만족도 최상위</div>
+              </div>
+
+              <div class="p-6 rounded-2xl bg-brand-darker/80 border border-brand-borderGold">
+                <div class="text-xs text-slate-400 mb-1">경피 수분 손실도 (TEWL)</div>
+                <div class="flex items-baseline gap-3 my-2">
+                  <span class="text-slate-500 text-lg line-through">34.8</span>
+                  <span class="text-3xl font-extrabold text-emerald-400 font-serif">14.2</span>
+                </div>
+                <div class="w-full bg-brand-card h-2 rounded-full overflow-hidden mt-3">
+                  <div class="bg-gradient-to-r from-brand-gold to-emerald-400 h-full rounded-full" style="width: 88%"></div>
+                </div>
+                <div class="text-[11px] text-emerald-400 mt-2 font-medium">피부 장벽 보습력 59% 강화</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Case 3 Content (Hidden by Default) -->
+          <div id="case-content-3" class="case-content hidden">
+            <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pb-6 border-b border-brand-border/60 mb-8">
+              <div>
+                <span class="text-xs font-mono text-brand-goldLight">CASE RECORD #NK-2025-209</span>
+                <h3 class="text-2xl font-bold text-white mt-1">62세 남성 | 만성 면역 저하증 및 잦은 감염·만성 피로</h3>
+                <p class="text-xs sm:text-sm text-slate-300 mt-1">자가 NK세포 38억 개 2주 초고활성 배양 후 정맥 전신 림프순환 투여</p>
+              </div>
+              <div class="px-4 py-2 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-bold shrink-0">
+                NK 활성도 정상치 대비 3.5배 상회
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div class="p-6 rounded-2xl bg-brand-darker/80 border border-brand-borderGold">
+                <div class="text-xs text-slate-400 mb-1">NK세포 활성도 (NK Activity)</div>
+                <div class="flex items-baseline gap-3 my-2">
+                  <span class="text-slate-500 text-lg line-through">185 pg</span>
+                  <span class="text-3xl font-extrabold text-emerald-400 font-serif">1,940 pg</span>
+                </div>
+                <div class="w-full bg-brand-card h-2 rounded-full overflow-hidden mt-3">
+                  <div class="bg-gradient-to-r from-brand-gold to-emerald-400 h-full rounded-full" style="width: 98%"></div>
+                </div>
+                <div class="text-[11px] text-emerald-400 mt-2 font-medium">면역 살상 활성도 10.4배 극대화</div>
+              </div>
+
+              <div class="p-6 rounded-2xl bg-brand-darker/80 border border-brand-borderGold">
+                <div class="text-xs text-slate-400 mb-1">IFN-γ (인터페론 감마) 분비</div>
+                <div class="flex items-baseline gap-3 my-2">
+                  <span class="text-slate-500 text-lg line-through">12 IU/mL</span>
+                  <span class="text-3xl font-extrabold text-emerald-400 font-serif">89 IU/mL</span>
+                </div>
+                <div class="w-full bg-brand-card h-2 rounded-full overflow-hidden mt-3">
+                  <div class="bg-gradient-to-r from-brand-gold to-emerald-400 h-full rounded-full" style="width: 90%"></div>
+                </div>
+                <div class="text-[11px] text-emerald-400 mt-2 font-medium">전신 면역 방어체계 즉각 가동</div>
+              </div>
+
+              <div class="p-6 rounded-2xl bg-brand-darker/80 border border-brand-borderGold">
+                <div class="text-xs text-slate-400 mb-1">만성 피로도 지수 (FAS)</div>
+                <div class="flex items-baseline gap-3 my-2">
+                  <span class="text-slate-500 text-lg line-through">46 점</span>
+                  <span class="text-3xl font-extrabold text-emerald-400 font-serif">15 점</span>
+                </div>
+                <div class="w-full bg-brand-card h-2 rounded-full overflow-hidden mt-3">
+                  <div class="bg-gradient-to-r from-brand-gold to-emerald-400 h-full rounded-full" style="width: 75%"></div>
+                </div>
+                <div class="text-[11px] text-emerald-400 mt-2 font-medium">신체 활력도 및 수면의 질 80% 향상</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ================= SECTION 6: VIP 상담 예약 FORM ================= -->
+    <section class="py-24 px-4 sm:px-6 lg:px-8 bg-brand-dark border-t border-brand-border relative" id="vip-reservation">
+      <div class="max-w-4xl mx-auto">
+        
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full badge-gold text-xs font-semibold uppercase tracking-wider mb-3">
+            Private VIP Reservation
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-3">
+            VIP 1:1 비공개 프라이빗 상담 예약
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base">
+            모든 정보는 철저한 의료법 및 개인정보보호 규정에 따라 100% 암호화되어 김응석 회장 전담 의료팀에게만 안전하게 전달됩니다.
+          </p>
+        </div>
+
+        <!-- Luxury Booking Card -->
+        <div class="rounded-3xl bg-brand-surface border-2 border-brand-borderGold p-8 sm:p-12 shadow-card-elevated relative overflow-hidden" id="booking-card-container">
+          
+          <form id="vip-booking-form" onsubmit="handleFormSubmit(event)" class="space-y-6">
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              
+              <!-- Patient Name -->
+              <div>
+                <label for="reservation-name" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">
+                  성함 (Name) <span class="text-rose-400">*</span>
+                </label>
+                <div class="relative">
+                  <input 
+                    type="text" 
+                    id="reservation-name" 
+                    name="name"
+                    required
+                    placeholder="홍길동 (또는 영문 실명)"
+                    oninput="validateNameField()"
+                    class="w-full px-4 py-3.5 rounded-xl bg-brand-darker border border-brand-border focus:border-brand-gold focus:ring-1 focus:ring-brand-gold text-white text-sm placeholder-slate-500 transition-all outline-none"
+                  />
+                  <span id="name-error" class="hidden text-xs text-rose-400 mt-1.5 block">최소 2글자 이상의 성함을 입력해주세요.</span>
+                </div>
+              </div>
+
+              <!-- Phone Number with Auto-formatting -->
+              <div>
+                <label for="reservation-phone" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">
+                  연락처 (Mobile Phone) <span class="text-rose-400">*</span>
+                </label>
+                <div class="relative">
+                  <input 
+                    type="tel" 
+                    id="reservation-phone" 
+                    name="phone"
+                    required
+                    maxlength="13"
+                    placeholder="010-0000-0000"
+                    oninput="formatPhoneNumber(this)"
+                    class="w-full px-4 py-3.5 rounded-xl bg-brand-darker border border-brand-border focus:border-brand-gold focus:ring-1 focus:ring-brand-gold text-white text-sm placeholder-slate-500 font-mono transition-all outline-none"
+                  />
+                  <span id="phone-error" class="hidden text-xs text-rose-400 mt-1.5 block">정확한 휴대폰 번호(010-XXXX-XXXX)를 입력해주세요.</span>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Program Selection -->
+            <div>
+              <label for="reservation-program" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">
+                희망 치료 프로그램 <span class="text-rose-400">*</span>
+              </label>
+              <select 
+                id="reservation-program" 
+                name="program"
+                required
+                class="w-full px-4 py-3.5 rounded-xl bg-brand-darker border border-brand-border focus:border-brand-gold focus:ring-1 focus:ring-brand-gold text-white text-sm transition-all outline-none cursor-pointer"
+              >
+                <option value="" disabled selected>상담을 희망하시는 프로그램을 선택해주세요</option>
+                <option value="metabolic">대사질환 당뇨·간기능 재생 프로그램 (인가 PB7230009)</option>
+                <option value="dermal">진피 줄기세포 & 피부 안티에이징 프로그램 (인가 PB7200020)</option>
+                <option value="nk">초고활성 자가 NK 면역세포 치료 (인가 PB7230008)</option>
+                <option value="all">VVIP 복합 전신 줄기세포 & NK 통합 재생 패키지</option>
+              </select>
+            </div>
+
+            <!-- Date & Time Preference -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div>
+                <label for="reservation-date" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">
+                  희망 사전 상담 일자 <span class="text-rose-400">*</span>
+                </label>
+                <input 
+                  type="date" 
+                  id="reservation-date" 
+                  name="date"
+                  required
+                  class="w-full px-4 py-3.5 rounded-xl bg-brand-darker border border-brand-border focus:border-brand-gold focus:ring-1 focus:ring-brand-gold text-white text-sm transition-all outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="reservation-time" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">
+                  희망 시간대 <span class="text-rose-400">*</span>
+                </label>
+                <select 
+                  id="reservation-time" 
+                  name="time"
+                  required
+                  class="w-full px-4 py-3.5 rounded-xl bg-brand-darker border border-brand-border focus:border-brand-gold focus:ring-1 focus:ring-brand-gold text-white text-sm transition-all outline-none cursor-pointer"
+                >
+                  <option value="morning_10">오전 10:00 - 서울 VIP 프라이빗 룸</option>
+                  <option value="afternoon_02">오후 02:00 - 서울 VIP 프라이빗 룸</option>
+                  <option value="afternoon_04">오후 04:00 - 서울 VIP 프라이빗 룸</option>
+                  <option value="evening_vip">오후 06:30 - 야간 비공개 VVIP 세션</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Medical Inquiries / Health Status -->
+            <div>
+              <label for="reservation-notes" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">
+                현재 건강 상태 및 주요 병력 (선택)
+              </label>
+              <textarea 
+                id="reservation-notes" 
+                name="notes"
+                rows="3"
+                placeholder="현재 진단받으신 질환(당뇨, 간기능 이상, 면역 저하 등), 복용 약물, 또는 원하시는 치료 목표를 남겨주시면 김응석 회장 전담팀이 1:1 사전 정밀 분석 자료를 준비합니다."
+                class="w-full px-4 py-3 rounded-xl bg-brand-darker border border-brand-border focus:border-brand-gold focus:ring-1 focus:ring-brand-gold text-white text-sm placeholder-slate-500 transition-all outline-none"
+              ></textarea>
+            </div>
+
+            <!-- Privacy Policy Checkbox -->
+            <div class="flex items-start gap-3 pt-2">
+              <input 
+                type="checkbox" 
+                id="reservation-privacy" 
+                name="privacy"
+                required
+                class="mt-1 w-4 h-4 rounded bg-brand-darker border-brand-border text-brand-gold focus:ring-brand-gold cursor-pointer"
+              />
+              <label for="reservation-privacy" class="text-xs text-slate-300 leading-relaxed cursor-pointer">
+                [필수] 개인정보 수집 및 VIP 전담 의료 컨시어지 상담 안내를 위한 이용에 동의합니다. 
+                (수집 항목: 성명, 연락처, 희망 상담 일정. 수집 목적: 1:1 맞춤 의료 상담 및 일정 조율)
+              </label>
+            </div>
+
+            <!-- Form Submit Button -->
+            <div class="pt-4">
+              <button 
+                type="submit" 
+                id="form-submit-btn"
+                class="w-full py-4 rounded-xl bg-gradient-to-r from-brand-goldDark via-brand-gold to-brand-goldLight text-brand-dark font-extrabold text-base tracking-wider uppercase shadow-gold-lg hover:opacity-95 transform hover:-translate-y-0.5 active:translate-y-0 transition-all flex items-center justify-center gap-2"
+              >
+                <i data-lucide="lock" class="w-4 h-4"></i>
+                <span>VIP 1:1 비공개 상담 신청 완료하기</span>
+              </button>
+            </div>
+
+          </form>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-brand-darker border-t border-brand-border py-12 px-4 sm:px-6 lg:px-8 text-xs text-slate-400">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-lg bg-brand-gold/20 flex items-center justify-center text-brand-goldLight font-serif font-bold border border-brand-gold/40">
+          RPC
+        </div>
+        <div>
+          <div class="text-slate-200 font-bold">RPC 재생의학 VIP 센터 (Regenerative Precision Clinic)</div>
+          <div class="text-[11px] text-slate-400">일본 후생노동성 제2종 인가 텐진 홀리스틱 뷰티 클리닉 & AS Medical Support CPC 제휴</div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-4 text-slate-400">
+        <span>개인정보처리방침</span>
+        <span>|</span>
+        <span>의료법 준수고지</span>
+        <span>|</span>
+        <span>후생노동성 인가코드 조회</span>
+      </div>
+
+      <div class="text-center md:text-right">
+        <p>© 2026 RPC Regenerative Precision Clinic. All rights reserved.</p>
+        <p class="text-[10px] text-slate-500 mt-1">본 웹사이트의 임상 데이터 및 인가 코드는 일본 후생노동성 재생의료 심의 결과에 기반합니다.</p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ================= INTERACTIVE MODAL (3 MAJOR PROGRAMS) ================= -->
+  <div id="program-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-md hidden opacity-0 transition-opacity duration-300">
+    
+    <div class="relative w-full max-w-2xl rounded-3xl bg-brand-surface border-2 border-brand-gold shadow-2xl p-6 sm:p-8 transform transition-transform duration-300 scale-95" id="modal-container">
+      
+      <!-- Modal Close Button -->
+      <button onclick="closeProgramModal()" class="absolute top-6 right-6 p-2 rounded-full bg-brand-card hover:bg-brand-cardHover text-slate-300 hover:text-white border border-brand-border transition-colors" aria-label="닫기">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <!-- Modal Badge & Header -->
+      <div class="flex items-center gap-2 mb-3">
+        <span id="modal-category-badge" class="px-3 py-1 rounded-full badge-gold text-xs font-mono font-semibold">
+          인가코드 로딩중
+        </span>
+        <span class="text-xs text-slate-300">MHLW Official Authorized</span>
+      </div>
+
+      <h3 id="modal-title" class="text-2xl sm:text-3xl font-extrabold text-white mb-2">
+        프로그램 제목
+      </h3>
+      <p id="modal-subtitle" class="text-xs sm:text-sm text-slate-300 mb-6">
+        프로그램 설명
+      </p>
+
+      <!-- Biomarker Comparison Table -->
+      <div class="rounded-2xl bg-brand-darker/90 border border-brand-borderGold p-5 mb-6 space-y-4">
+        <div class="flex items-center justify-between text-xs font-semibold text-brand-goldLight pb-2 border-b border-brand-border/60">
+          <span>주요 임상 바이오마커 (Biomarkers)</span>
+          <span>임상 개선 수치</span>
+        </div>
+        <div id="modal-biomarkers" class="space-y-2.5 text-xs sm:text-sm">
+          <!-- Populated Dynamically -->
+        </div>
+      </div>
+
+      <!-- Protocols Detail Points -->
+      <div class="mb-8">
+        <h4 class="text-xs font-bold text-slate-200 uppercase tracking-wider mb-3">세부 시술 프로토콜 및 특징</h4>
+        <ul id="modal-protocol-list" class="space-y-2 text-xs sm:text-sm text-slate-300">
+          <!-- Populated Dynamically -->
+        </ul>
+      </div>
+
+      <!-- Modal CTA: Pre-fill & Scroll to Form -->
+      <div class="flex flex-col sm:flex-row gap-3">
+        <button 
+          id="modal-reserve-btn" 
+          onclick="prefillAndScrollToForm()" 
+          class="flex-1 py-3.5 rounded-xl bg-gradient-to-r from-brand-goldDark via-brand-gold to-brand-goldLight text-brand-dark font-extrabold text-sm tracking-wider uppercase shadow-gold-sm hover:shadow-gold-lg transition-all flex items-center justify-center gap-2"
+        >
+          <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+          <span>이 프로그램으로 상담 예약</span>
+        </button>
+        <button 
+          onclick="closeProgramModal()" 
+          class="px-6 py-3.5 rounded-xl bg-brand-card hover:bg-brand-cardHover text-slate-200 text-sm font-semibold border border-brand-border transition-colors"
+        >
+          닫기
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ================= VIP RESERVATION CONFIRMATION MODAL ================= -->
+  <div id="confirmation-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/90 backdrop-blur-lg hidden opacity-0 transition-opacity duration-300">
+    
+    <div class="relative w-full max-w-lg rounded-3xl bg-brand-surface border-2 border-brand-gold p-8 sm:p-10 shadow-gold-lg text-center transform transition-transform duration-300 scale-95">
+      
+      <!-- Glowing Success Icon -->
+      <div class="w-20 h-20 rounded-full bg-brand-gold/20 border-2 border-brand-gold mx-auto flex items-center justify-center text-brand-goldLight mb-6 shadow-gold-sm pulse-gold">
+        <i data-lucide="check-circle" class="w-10 h-10 text-brand-goldLight"></i>
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full badge-gold text-xs font-semibold mb-3">
+        VIP RESERVATION CONFIRMED
+      </div>
+
+      <h3 class="text-2xl sm:text-3xl font-extrabold text-white mb-2">
+        상담 예약이 접수되었습니다
+      </h3>
+      <p class="text-xs sm:text-sm text-slate-300 mb-6">
+        김응석 회장 전담 VIP 의전 매니저가 기재해주신 연락처로 2시간 이내에 개별 유선 연락을 드립니다.
+      </p>
+
+      <!-- VIP Reservation Code Card -->
+      <div class="p-5 rounded-2xl bg-brand-darker/90 border border-brand-gold/40 text-left mb-6 space-y-3">
+        <div class="text-xs text-slate-400 flex justify-between items-center">
+          <span>VIP 예약 고유 코드</span>
+          <span class="text-[10px] px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-mono">ENCRYPTED</span>
+        </div>
+        
+        <div class="flex items-center justify-between gap-3 bg-brand-card px-4 py-3 rounded-xl border border-brand-border">
+          <span id="confirmed-vip-code" class="text-lg sm:text-xl font-mono font-extrabold text-brand-goldLight tracking-wider">
+            RPC-2026-XXXXXX
+          </span>
+          <button 
+            onclick="copyVipCodeToClipboard()" 
+            id="btn-copy-code"
+            class="px-3 py-1.5 rounded-lg bg-brand-gold/20 hover:bg-brand-gold/30 text-brand-goldLight text-xs font-semibold flex items-center gap-1.5 transition-colors border border-brand-gold/40"
+          >
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            <span id="copy-btn-text">코드 복사</span>
+          </button>
+        </div>
+
+        <div class="pt-2 text-xs text-slate-300 space-y-1.5">
+          <div class="flex justify-between">
+            <span class="text-slate-400">신청자 성함</span>
+            <span id="confirmed-patient-name" class="font-medium text-slate-100">-</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-slate-400">예약 연락처</span>
+            <span id="confirmed-patient-phone" class="font-medium text-slate-100">-</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-slate-400">선택 프로그램</span>
+            <span id="confirmed-patient-program" class="font-medium text-brand-goldLight">-</span>
+          </div>
+        </div>
+      </div>
+
+      <button 
+        onclick="closeConfirmationModal()" 
+        class="w-full py-4 rounded-xl bg-gradient-to-r from-brand-goldDark via-brand-gold to-brand-goldLight text-brand-dark font-extrabold text-sm tracking-wider uppercase shadow-gold-sm hover:shadow-gold-lg transition-all"
+      >
+        확인 완료
+      </button>
+
+    </div>
+  </div>
+
+
+  <!-- ================= JAVASCRIPT CORE APPLICATION LOGIC ================= -->
+  <script>
+    // Data definition for the 3 major programs
+    const PROGRAM_DATA = {
+      metabolic: {
+        code: 'PB7230009',
+        type: '일본 후생노동성 제2종 재생의료계획 인가',
+        title: '대사질환 당뇨·간기능 재생 솔루션',
+        subtitle: 'Autologous Mesenchymal Stem Cell Therapy for Metabolic & Hepatic Regeneration',
+        biomarkers: [
+          { name: 'HbA1c (당화혈색소)', value: '8.8% → 6.1% (평균 -2.7%p 강하)' },
+          { name: 'AST / ALT (간 효소 수치)', value: '78/84 → 24/22 U/L (완전 정상화)' },
+          { name: 'HOMA-IR (인슐린 저항성)', value: '3.8 → 1.9 (48% 대폭 개선)' },
+          { name: '공복 혈당 (Fasting Glucose)', value: '168 mg/dL → 104 mg/dL' }
+        ],
+        protocols: [
+          'AS Medical Support CPC 3D 부직포 추출법으로 신선 미분화 줄기세포(SVF) 1억 개 이상 분리',
+          '4시간 이내 무동결 상태로 텐진 클리닉에서 표적 정맥 주입 (Homing Effect 극대화)',
+          '췌장 베타세포 인슐린 분비능 회복 및 간세포 재생 촉진 파라크라인 인자 방출',
+          '김응석 회장 전담: 1회 집중 투여 후 1·3·6개월 바이오마커 추적 검진'
+        ]
+      },
+      dermal: {
+        code: 'PB7200020',
+        type: '일본 후생노동성 제3종 재생의료계획 인가',
+        title: '진피 줄기세포 & 피부 안티에이징',
+        subtitle: 'Autologous Dermal Fibroblast & Stem Cell 3D Skin Matrix Regeneration',
+        biomarkers: [
+          { name: 'VAS 탄력 만족도 지표', value: '9.4 / 10.0 점 (최상위 만족도)' },
+          { name: '초음파 진피 치밀도', value: '+340% 증가 (콜라겐 망상층 복원)' },
+          { name: '경피 수분 손실도 (TEWL)', value: '62% 대폭 개선 (장벽 재건)' },
+          { name: '피부 미세 주름 깊이', value: '평균 -43.5% 축소' }
+        ],
+        protocols: [
+          '귀 뒤 미세 진피 조직에서 고활성 섬유아세포 및 줄기세포 선택적 분리',
+          '콜라겐 Type I, III, VII 3중 합성 유도 무균 배양 프로토콜',
+          '안면 진피 전층에 미세 타겟팅 3D 마이크로 주입 기술 적용',
+          '추천 주기: 3회 프리미엄 사이클 권장 (반영구적 진피 재생)'
+        ]
+      },
+      nk: {
+        code: 'PB7230008',
+        type: '일본 후생노동성 제3종 재생의료계획 인가',
+        title: '초고활성 자가 NK 면역세포 치료',
+        subtitle: 'Ultra-Activated Autologous NK Cell Immunotherapy & Systemic Boosting',
+        biomarkers: [
+          { name: 'NK 세포 활성도 (NK Activity)', value: '210 → 1,850 pg/mL (8.8배 초고활성)' },
+          { name: 'IFN-γ (인터페론 감마) 분비', value: '7.2배 폭발적 증가' },
+          { name: 'CD56+ CD16+ 발현 순도', value: '98.1% (고순도 표적 살상능)' },
+          { name: '변이 및 비정상세포 살상능', value: '기존 대비 8.4배 증강' }
+        ],
+        protocols: [
+          '환자 자가 말초혈액 50cc 채혈 후 2주간 AS Medical CPC 무균 환경에서 특수 활성화 증식',
+          '단 2주 만에 20억~50억 개의 초고활성 NK세포로 1,000배 이상 대량 증폭',
+          '체내 주입 시 전신 림프순환계를 통해 미세 변이세포 및 노화세포 즉각 탐색·제거',
+          '추천 주기: 1사이클 3~6회 집중 면역 부스팅 프로토콜'
+        ]
+      }
+    };
+
+    let currentSelectedProgramKey = null;
+
+    // 1. Smooth Scroll Implementation
+    function smoothScrollTo(targetSelector) {
+      const targetElement = document.querySelector(targetSelector);
+      if (targetElement) {
+        targetElement.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    // Mobile Menu Controls
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      
+      if (menu.classList.contains('hidden')) {
+        menu.classList.remove('hidden');
+        iconOpen.classList.add('hidden');
+        iconClose.classList.remove('hidden');
+      } else {
+        menu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      }
+    }
+
+    function mobileNavClick(targetSelector) {
+      toggleMobileMenu();
+      setTimeout(() => {
+        smoothScrollTo(targetSelector);
+      }, 150);
+    }
+
+    // 2. Interactive Program Modals Logic
+    function openProgramModal(programKey) {
+      const currentLang = window.getCurrentLanguage ? window.getCurrentLanguage() : 'ko';
+      const programSource = (window.MULTI_PROGRAM_DATA && window.MULTI_PROGRAM_DATA[currentLang]) ? window.MULTI_PROGRAM_DATA[currentLang] : PROGRAM_DATA;
+      const data = programSource[programKey];
+      if (!data) return;
+
+      currentSelectedProgramKey = programKey;
+
+      const approvalPrefix = currentLang === 'ja' ? '認可' : (currentLang === 'en' ? 'Approval' : '인가');
+      document.getElementById('modal-category-badge').textContent = `${approvalPrefix} ${data.code} | ${data.type}`;
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-subtitle').textContent = data.subtitle;
+
+      // Populate Biomarkers
+      const biomarkersContainer = document.getElementById('modal-biomarkers');
+      biomarkersContainer.innerHTML = data.biomarkers.map(b => `
+        <div class="flex items-center justify-between py-2 border-b border-brand-border/40 last:border-0">
+          <span class="text-slate-300 font-medium">${b.name}</span>
+          <span class="font-bold text-emerald-400 font-mono">${b.value}</span>
+        </div>
+      `).join('');
+
+      // Populate Protocols
+      const protocolContainer = document.getElementById('modal-protocol-list');
+      protocolContainer.innerHTML = data.protocols.map(p => `
+        <li class="flex items-start gap-2.5">
+          <i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+          <span>${p}</span>
+        </li>
+      `).join('');
+
+      const modal = document.getElementById('program-modal');
+      const container = document.getElementById('modal-container');
+      
+      modal.classList.remove('hidden');
+      setTimeout(() => {
+        modal.classList.remove('opacity-0');
+        container.classList.remove('scale-95');
+        container.classList.add('scale-100');
+        lucide.createIcons();
+      }, 10);
+    }
+
+    function closeProgramModal() {
+      const modal = document.getElementById('program-modal');
+      const container = document.getElementById('modal-container');
+      
+      modal.classList.add('opacity-0');
+      container.classList.remove('scale-100');
+      container.classList.add('scale-95');
+      setTimeout(() => {
+        modal.classList.add('hidden');
+      }, 300);
+    }
+
+    // 3. Pre-fill & Scroll to Form Logic
+    function prefillAndScrollToForm() {
+      closeProgramModal();
+      
+      if (currentSelectedProgramKey) {
+        const selectElement = document.getElementById('reservation-program');
+        if (selectElement) {
+          selectElement.value = currentSelectedProgramKey;
+          
+          // Visual highlight pulse effect on the select input
+          selectElement.classList.add('ring-2', 'ring-brand-gold', 'bg-brand-card');
+          setTimeout(() => {
+            selectElement.classList.remove('ring-2', 'ring-brand-gold', 'bg-brand-card');
+          }, 2000);
+        }
+      }
+
+      // Smooth scroll to VIP reservation section
+      setTimeout(() => {
+        smoothScrollTo('#vip-reservation');
+      }, 200);
+    }
+
+    // Phone Auto-formatting (010-0000-0000)
+    function formatPhoneNumber(input) {
+      let value = input.value.replace(/[^0-9]/g, '');
+      if (value.length > 11) {
+        value = value.slice(0, 11);
+      }
+      
+      let formatted = '';
+      if (value.length < 4) {
+        formatted = value;
+      } else if (value.length < 7) {
+        formatted = `${value.slice(0, 3)}-${value.slice(3)}`;
+      } else if (value.length < 11) {
+        formatted = `${value.slice(0, 3)}-${value.slice(3, 6)}-${value.slice(6)}`;
+      } else {
+        formatted = `${value.slice(0, 3)}-${value.slice(3, 7)}-${value.slice(7)}`;
+      }
+      
+      input.value = formatted;
+      
+      const phoneError = document.getElementById('phone-error');
+      if (value.length >= 10) {
+        phoneError.classList.add('hidden');
+      }
+    }
+
+    function validateNameField() {
+      const nameInput = document.getElementById('reservation-name');
+      const nameError = document.getElementById('name-error');
+      if (nameInput.value.trim().length < 2) {
+        nameError.classList.remove('hidden');
+        return false;
+      } else {
+        nameError.classList.add('hidden');
+        return true;
+      }
+    }
+
+    // Form Submission & VIP Code Generation
+    function handleFormSubmit(event) {
+      event.preventDefault();
+
+      const nameInput = document.getElementById('reservation-name');
+      const phoneInput = document.getElementById('reservation-phone');
+      const programSelect = document.getElementById('reservation-program');
+      const privacyCheck = document.getElementById('reservation-privacy');
+
+      const isNameValid = validateNameField();
+      const phoneClean = phoneInput.value.replace(/[^0-9]/g, '');
+      const isPhoneValid = phoneClean.length >= 10;
+      const phoneError = document.getElementById('phone-error');
+
+      if (!isPhoneValid) {
+        phoneError.classList.remove('hidden');
+      } else {
+        phoneError.classList.add('hidden');
+      }
+
+      if (!isNameValid || !isPhoneValid || !privacyCheck.checked) {
+        return;
+      }
+
+      // Generate 6-digit random code for VIP reservation
+      const randomSixDigit = Math.floor(100000 + Math.random() * 900000);
+      const generatedCode = `RPC-2026-${randomSixDigit}`;
+
+      // Populate confirmation modal fields
+      document.getElementById('confirmed-vip-code').textContent = generatedCode;
+      document.getElementById('confirmed-patient-name').textContent = nameInput.value;
+      document.getElementById('confirmed-patient-phone').textContent = phoneInput.value;
+      
+      const selectedOptionText = programSelect.options[programSelect.selectedIndex]?.text || 'VIP 맞춤 프로그램';
+      document.getElementById('confirmed-patient-program').textContent = selectedOptionText;
+
+      // Show confirmation modal
+      const confirmModal = document.getElementById('confirmation-modal');
+      confirmModal.classList.remove('hidden');
+      setTimeout(() => {
+        confirmModal.classList.remove('opacity-0');
+        lucide.createIcons();
+      }, 10);
+
+      // Reset form
+      document.getElementById('vip-booking-form').reset();
+    }
+
+    function closeConfirmationModal() {
+      const confirmModal = document.getElementById('confirmation-modal');
+      confirmModal.classList.add('opacity-0');
+      setTimeout(() => {
+        confirmModal.classList.add('hidden');
+      }, 300);
+    }
+
+    // Copy VIP Code to Clipboard
+    function copyVipCodeToClipboard() {
+      const codeText = document.getElementById('confirmed-vip-code').textContent.trim();
+      navigator.clipboard.writeText(codeText).then(() => {
+        const copyBtnText = document.getElementById('copy-btn-text');
+        const originalText = copyBtnText.textContent;
+        copyBtnText.textContent = '복사 완료!';
+        setTimeout(() => {
+          copyBtnText.textContent = originalText;
+        }, 2000);
+      }).catch(() => {
+        alert(`예약 코드: ${codeText}`);
+      });
+    }
+
+    // Case Tabs Switcher
+    function switchCaseTab(caseId) {
+      document.querySelectorAll('.case-tab-btn').forEach(btn => {
+        btn.classList.remove('active', 'bg-brand-card', 'text-brand-goldLight', 'border-brand-gold', 'shadow-gold-sm');
+        btn.classList.add('bg-brand-surface', 'text-slate-400', 'border-brand-border');
+      });
+
+      document.querySelectorAll('.case-content').forEach(c => {
+        c.classList.add('hidden');
+        c.classList.remove('block');
+      });
+
+      if (caseId === 'case1') {
+        const btn = document.getElementById('btn-case-1');
+        btn.classList.add('active', 'bg-brand-card', 'text-brand-goldLight', 'border-brand-gold', 'shadow-gold-sm');
+        btn.classList.remove('bg-brand-surface', 'text-slate-400', 'border-brand-border');
+        document.getElementById('case-content-1').classList.remove('hidden');
+        document.getElementById('case-content-1').classList.add('block');
+      } else if (caseId === 'case2') {
+        const btn = document.getElementById('btn-case-2');
+        btn.classList.add('active', 'bg-brand-card', 'text-brand-goldLight', 'border-brand-gold', 'shadow-gold-sm');
+        btn.classList.remove('bg-brand-surface', 'text-slate-400', 'border-brand-border');
+        document.getElementById('case-content-2').classList.remove('hidden');
+        document.getElementById('case-content-2').classList.add('block');
+      } else if (caseId === 'case3') {
+        const btn = document.getElementById('btn-case-3');
+        btn.classList.add('active', 'bg-brand-card', 'text-brand-goldLight', 'border-brand-gold', 'shadow-gold-sm');
+        btn.classList.remove('bg-brand-surface', 'text-slate-400', 'border-brand-border');
+        document.getElementById('case-content-3').classList.remove('hidden');
+        document.getElementById('case-content-3').classList.add('block');
+      }
+    }
+
+    // Set Default Reservation Date to Tomorrow & Initialize i18n
+    document.addEventListener('DOMContentLoaded', () => {
+      // Initialize saved language or default to Korean
+      const savedLang = localStorage.getItem('raphacell_lang') || 'ko';
+      if (window.setLanguage) {
+        window.setLanguage(savedLang);
+      } else if (window.lucide) {
+        lucide.createIcons();
+      }
+      
+      const dateInput = document.getElementById('reservation-date');
+      if (dateInput) {
+        const tomorrow = new Date();
+        tomorrow.setDate(tomorrow.getDate() + 1);
+        const yyyy = tomorrow.getFullYear();
+        const mm = String(tomorrow.getMonth() + 1).padStart(2, '0');
+        const dd = String(tomorrow.getDate()).padStart(2, '0');
+        dateInput.value = `${yyyy}-${mm}-${dd}`;
+        dateInput.min = `${yyyy}-${mm}-${dd}`;
+      }
+    });
+  </script>
+
+</body>
+</html>
