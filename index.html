@@ -19,6 +19,13 @@
 
   <!-- Multilingual i18n Engine (KO / JA / EN) -->
   <script src="./i18n.js"></script>
+  <script>
+    if (typeof window.setLanguage !== 'function') {
+      var fallbackI18n = document.createElement('script');
+      fallbackI18n.src = './public/i18n.js';
+      document.head.appendChild(fallbackI18n);
+    }
+  </script>
 
   <script>
     tailwind.config = {
@@ -1781,8 +1788,13 @@
     // Set Default Reservation Date to Tomorrow & Initialize i18n
     document.addEventListener('DOMContentLoaded', () => {
       // Initialize saved language or default to Korean
-      const savedLang = localStorage.getItem('raphacell_lang') || 'ko';
-      if (window.setLanguage) {
+      let savedLang = 'ko';
+      try {
+        savedLang = localStorage.getItem('raphacell_lang') || 'ko';
+      } catch (e) {
+        savedLang = 'ko';
+      }
+      if (typeof window.setLanguage === 'function') {
         window.setLanguage(savedLang);
       } else if (window.lucide) {
         lucide.createIcons();

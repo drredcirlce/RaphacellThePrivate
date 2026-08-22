@@ -878,7 +878,11 @@ let currentLanguage = 'ko';
 function setLanguage(lang) {
   if (!['ko', 'ja', 'en'].includes(lang)) return;
   currentLanguage = lang;
-  localStorage.setItem('raphacell_lang', lang);
+  try {
+    localStorage.setItem('raphacell_lang', lang);
+  } catch (e) {
+    console.warn('localStorage not accessible:', e);
+  }
 
   // Update language buttons visual active state
   ['ko', 'ja', 'en'].forEach(l => {
@@ -951,6 +955,23 @@ function setLanguage(lang) {
   if (window.lucide) {
     lucide.createIcons();
   }
+}
+
+// Auto-initialize saved or default language
+function initI18n() {
+  let savedLang = 'ko';
+  try {
+    savedLang = localStorage.getItem('raphacell_lang') || 'ko';
+  } catch (e) {
+    savedLang = 'ko';
+  }
+  setLanguage(savedLang);
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initI18n);
+} else {
+  initI18n();
 }
 
 // Export for global access in index.html
