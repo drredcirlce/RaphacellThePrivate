@@ -115,14 +115,20 @@ const TRANSLATIONS_DATA = {
       card1Type: '제2종 재생의료',
       card1Title: '대사질환 당뇨·간기능 재생',
       card1Desc: '인슐린 저항성 개선, 비알코올성 지방간(NAFLD) 및 간경변 수치 정상화, 췌장 베타세포 회복.',
+      card1Snip1Lbl: 'HbA1c (당화혈색소)',
+      card1Snip2Lbl: 'AST / ALT 간수치',
       card2Code: '인가 PB7200020',
       card2Type: '제3종 재생의료',
       card2Title: '진피 줄기세포 피부 안티에이징',
       card2Desc: '자가 진피 섬유아세포 재건, 콜라겐 3중 밀도 복원, 깊은 주름 및 노화 피부 장벽의 근본적 재생.',
+      card2Snip1Lbl: 'VAS 탄력 만족도',
+      card2Snip2Lbl: '진피 치밀도 향상',
       card3Code: '인가 PB7230008',
       card3Type: '제3종 재생의료',
       card3Title: '초고활성 NK 면역세포 치료',
-      card3Desc: '자가 NK세포 20억~50억 개 2주 무균 고순도 대량 증식, 암세포 및 변이세포 살상능 8배 극대화.'
+      card3Desc: '자가 NK세포 20억~50억 개 2주 무균 고순도 대량 증식, 암세포 및 변이세포 살상능 8배 극대화.',
+      card3Snip1Lbl: 'NK 세포 활성도',
+      card3Snip2Lbl: 'IFN-γ 분비능'
     },
     globalLoop: {
       pill: 'Global VIP Concierge Loop',
@@ -204,6 +210,8 @@ const TRANSLATIONS_DATA = {
       timeOpt4: '오후 06:30 - 야간 비공개 VVIP 세션',
       notesLabel: '현재 건강 상태 및 주요 병력 (선택)',
       notesPlaceholder: '현재 진단받으신 질환(당뇨, 간기능 이상, 면역 저하 등), 복용 약물, 또는 원하시는 치료 목표를 남겨주시면 김응석 회장 전담팀이 1:1 사전 정밀 분석 자료를 준비합니다.',
+      nameError: '최소 2글자 이상의 성함을 입력해주세요.',
+      phoneError: '정확한 휴대폰 번호(010-XXXX-XXXX)를 입력해주세요.',
       privacyLabel: '[필수] 개인정보 수집 및 VIP 전담 의료 컨시어지 상담 안내를 위한 이용에 동의합니다. (수집 항목: 성명, 연락처, 희망 상담 일정. 수집 목적: 1:1 맞춤 의료 상담 및 일정 조율)',
       submitBtn: 'VIP 1:1 비공개 상담 신청 완료하기'
     },
@@ -348,14 +356,20 @@ const TRANSLATIONS_DATA = {
       card1Type: '第2種 再生医療',
       card1Title: '代謝疾患 糖尿病・肝機能再生',
       card1Desc: 'インスリン抵抗性改善、非アルコール性脂肪肝（NAFLD）および肝機能数値の正常化、膵臓ベータ細胞修復。',
+      card1Snip1Lbl: 'HbA1c (糖化ヘモグロビン)',
+      card1Snip2Lbl: 'AST / ALT 肝機能数値',
       card2Code: '認可 PB7200020',
       card2Type: '第3種 再生医療',
       card2Title: '真皮幹細胞 肌アンチエイジング',
       card2Desc: '自己真皮線維芽細胞再建、コラーゲン3重密度復元、深いシワおよび老化肌バリアの根本再生。',
+      card2Snip1Lbl: 'VAS 弾力満足度',
+      card2Snip2Lbl: '真皮密度向上',
       card3Code: '認可 PB7230008',
       card3Type: '第3種 再生医療',
       card3Title: '超高活性 NK免疫細胞治療',
-      card3Desc: '自己NK細胞20億〜50億個を2週間無菌高純度大量増殖、変異細胞殺傷能力を8倍極大化。'
+      card3Desc: '自己NK細胞20億〜50億個を2週間無菌高純度大量増殖、変異細胞殺傷能力を8倍極大化。',
+      card3Snip1Lbl: 'NK細胞活性度',
+      card3Snip2Lbl: 'IFN-γ 分泌能'
     },
     globalLoop: {
       pill: 'Global VIP Concierge Loop',
@@ -437,6 +451,8 @@ const TRANSLATIONS_DATA = {
       timeOpt4: '午後 06:30 - 夜間非公開VVIPセッション',
       notesLabel: '現在の健康状態および主な既往歴 (任意)',
       notesPlaceholder: '現在診断されている疾患（糖尿病、肝機能異常、免疫低下など）、服薬中の薬剤、ご希望の治療目標をご記入いただくと、金応錫会長専任チームが1:1事前分析資料を準備いたします。',
+      nameError: 'お名前を2文字以上で入力してください。',
+      phoneError: '正確な携帯電話番号を入力してください。',
       privacyLabel: '[必須] 個人情報の収集およびVIP専任医療コンシェルジュ相談案内のための利用に同意します。(収集項目: 氏名、連絡先、希望相談日程。目的: 1:1個別医療相談および日程調整)',
       submitBtn: 'VIP 1:1 非公開相談を申し込む'
     },
@@ -581,14 +597,20 @@ const TRANSLATIONS_DATA = {
       card1Type: 'Class 2 Regenerative Medicine',
       card1Title: 'Metabolic, Diabetic & Hepatic Therapy',
       card1Desc: 'Reverses insulin resistance, normalizes NAFLD & liver enzymes, and restores pancreatic beta-cell function.',
+      card1Snip1Lbl: 'HbA1c (Glycated Hemoglobin)',
+      card1Snip2Lbl: 'AST / ALT Liver Enzymes',
       card2Code: 'Approval PB7200020',
       card2Type: 'Class 3 Regenerative Medicine',
       card2Title: 'Dermal Stem Cell Anti-Aging',
       card2Desc: 'Reconstructs autologous dermal fibroblasts, restores 3D collagen matrix density, and rejuvenates deep structural skin layers.',
+      card2Snip1Lbl: 'VAS Elasticity Rating',
+      card2Snip2Lbl: 'Dermal Density Increase',
       card3Code: 'Approval PB7230008',
       card3Type: 'Class 3 Regenerative Medicine',
       card3Title: 'Ultra-Activated NK Immunotherapy',
-      card3Desc: 'Expands 2–5 billion autologous NK cells over 2 weeks in aseptic GMP culture, increasing abnormal cell cytotoxicity by 8x.'
+      card3Desc: 'Expands 2–5 billion autologous NK cells over 2 weeks in aseptic GMP culture, increasing abnormal cell cytotoxicity by 8x.',
+      card3Snip1Lbl: 'NK Cell Activity',
+      card3Snip2Lbl: 'IFN-γ Secretion'
     },
     globalLoop: {
       pill: 'Global VIP Concierge Loop',
@@ -670,6 +692,8 @@ const TRANSLATIONS_DATA = {
       timeOpt4: '06:30 PM - Evening Confidential VVIP Session',
       notesLabel: 'Current Health Condition & Medical History (Optional)',
       notesPlaceholder: 'Please share any diagnosed conditions (diabetes, hepatic dysfunction, immune fatigue, etc.), current medications, or therapy goals for personalized pre-analysis.',
+      nameError: 'Please enter a name with at least 2 characters.',
+      phoneError: 'Please enter a valid mobile phone number.',
       privacyLabel: '[Required] I agree to the collection and use of personal data for 1:1 VIP medical concierge consultation. (Items: Name, Contact, Preferred Date. Purpose: Personalized medical inquiry & scheduling)',
       submitBtn: 'Submit VIP 1:1 Private Consultation Request'
     },
@@ -878,6 +902,7 @@ let currentLanguage = 'ko';
 function setLanguage(lang) {
   if (!['ko', 'ja', 'en'].includes(lang)) return;
   currentLanguage = lang;
+  document.documentElement.lang = lang;
   try {
     localStorage.setItem('raphacell_lang', lang);
   } catch (e) {
@@ -950,6 +975,12 @@ function setLanguage(lang) {
       el.setAttribute('placeholder', value);
     }
   });
+
+  // Re-render open modal if active
+  const programModal = document.getElementById('program-modal');
+  if (programModal && !programModal.classList.contains('hidden') && typeof window.openProgramModal === 'function' && window.currentSelectedProgramKey) {
+    window.openProgramModal(window.currentSelectedProgramKey);
+  }
 
   // Re-render icons if needed
   if (window.lucide) {
