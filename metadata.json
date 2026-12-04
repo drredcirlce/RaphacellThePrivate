@@ -1,6 +1,6 @@
 {
   "name": "RPC Regenerative Medicine VIP Center",
-  "description": "Premier Regenerative Medicine VIP Center - 96.8% Live Cell Technology, Dr. Kim Eung-seok 1:1 Pre-screening Dual-Gate System, MHLW Class 2 Authorized Tenjin Holistic Beauty Clinic & AS Medical Support CPC Partner.",
+  "description": "일본 현지 시술부터 한국 밀착 케어까지, 환자만을 위한 투명한 동행",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+  <defs>
+    <linearGradient id="goldBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0CE62"/>
+      <stop offset="50%" stop-color="#E3AF3C"/>
+      <stop offset="100%" stop-color="#D78E20"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Transparent background -->
+  <rect width="320" height="80" fill="none"/>
+
+  <!-- Gold Emblem Squircle -->
+  <rect x="10" y="12" width="56" height="56" rx="14" fill="url(#goldBg)"/>
+
+  <!-- DNA Double Helix in Forest Teal -->
+  <g stroke="#065B51" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Connecting rungs -->
+    <line x1="29" y1="27" x2="47" y2="27" stroke-width="2.5"/>
+    <line x1="34" y1="35" x2="42" y2="35" stroke-width="2.5"/>
+    <line x1="34" y1="45" x2="42" y2="45" stroke-width="2.5"/>
+    <line x1="29" y1="53" x2="47" y2="53" stroke-width="2.5"/>
+
+    <!-- Strand 1 -->
+    <path d="M 42 19 C 40 25, 27 34, 38 40 C 49 46, 36 55, 34 61" fill="none" stroke-width="3.2"/>
+    <!-- Strand 2 -->
+    <path d="M 34 19 C 36 25, 49 34, 38 40 C 27 46, 40 55, 42 61" fill="none" stroke-width="3.2"/>
+  </g>
+
+  <!-- RaphCell Typography -->
+  <text x="76" y="50" font-family="'Times New Roman', 'Playfair Display', 'Cormorant Garamond', serif" font-size="35" font-weight="bold" fill="#065B51" letter-spacing="-0.5">RaphCell</text>
+
+  <!-- The Private Outline Box -->
+  <rect x="206" y="25" width="104" height="28" rx="4" fill="none" stroke="#C59A2F" stroke-width="1.4"/>
+  <text x="214" y="45" font-family="'Times New Roman', 'Playfair Display', serif" font-size="16" font-weight="500" fill="#C59A2F">The Private</text>
+
+  <!-- Subtitle: GLOBAL REGENERATION MEDICINE -->
+  <text x="77" y="67" font-family="'Inter', 'Arial', sans-serif" font-size="10.5" font-weight="700" fill="#065B51" letter-spacing="1.4">GLOBAL REGENERATION MEDICINE</text>
+</svg>
